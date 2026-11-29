@@ -1,0 +1,8 @@
+--- a/cv2/version.py
++++ b/cv2/version.py
+@@ -1,4 +1,4 @@
+-opencv_version = "4.14.0.94"
++opencv_version = "4.14.0.94+imulyzer.ippfree1"
+ contrib = False
+ headless = False
+ rolling = False

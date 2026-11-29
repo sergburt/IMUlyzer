@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cervical-imu-lab"
+version = "1.0.0"
+description = "Local scientific workbench for thorax-relative external cervical IMU curve reconstruction"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Sergejs Burtovojs" }]
+dependencies = [
+  "numpy>=2.0,<3",
+  "scipy>=1.14,<2",
+  "pandas>=2.2,<4",
+  "openpyxl>=3.1,<4",
+  "PySide6>=6.8,<7",
+  "pyqtgraph>=0.13,<1",
+  "matplotlib>=3.9,<4",
+  "pypdf>=5,<8",
+  "pypdfium2>=4,<6",
+  "opencv-python>=4.10,<5",
+  "av>=18.1,<19",
+]
+
+[project.optional-dependencies]
+orientation = ["vqf>=2.0,<3"]
+model3d = [
+  "pyvista>=0.47,<0.48",
+  "pyvistaqt>=0.11,<0.12",
+  "vtk>=9.6,<9.7",
+]
+test = [
+  "pytest>=8,<10",
+  "pytest-qt>=4.4,<5",
+  "hypothesis>=6.100,<7",
+  "ruff>=0.8,<1",
+]
+package = ["nuitka>=2.6,<3", "ordered-set>=4.1,<5", "zstandard>=0.23,<1"]
+
+[project.scripts]
+cervical-imu-lab = "cervical_imu_lab.__main__:main"
+cervical-imu-cli = "cervical_imu_lab.cli:main"
+imulyzer-import-parameter-results = "cervical_imu_lab.services.manuscript.parameter_results:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cervical_imu_lab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+qt_api = "pyside6"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

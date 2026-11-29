@@ -1,0 +1,12 @@
+--- a/src/svg/qsvgrenderer.cpp
++++ b/src/svg/qsvgrenderer.cpp
+@@ -595,3 +595,9 @@
+ #include "moc_qsvgrenderer.cpp"
+ 
++// IMUlyzer replacement qualification, 2026-09-30. No rendering behavior changed.
++extern "C" Q_SVG_EXPORT const char *imulyzer_license_replacement_probe()
++{
++    return "IMUlyzer modified QtSvg 6.11.0 replacement test";
++}
++
+ #endif // QT_NO_SVGRENDERER

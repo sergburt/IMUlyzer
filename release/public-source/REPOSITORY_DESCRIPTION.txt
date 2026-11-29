@@ -1,0 +1,1 @@
+IMUlyzer 1.0.0 | Windows software for external segment-based cervical motion analysis using wearable IMUs and video. Software DOI (reserved): 10.5281/zenodo.24657631

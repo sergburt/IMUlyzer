@@ -1,0 +1,27 @@
+name: Feature or figure request
+description: Suggest a workflow, figure, documentation or usability improvement.
+title: "[Request] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to accomplish?
+      description: Describe the user task and what is difficult in the current app.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: For a figure, identify its title/ID, axes, units, grouping and desired export. State whether this changes presentation only or the numerical calculation.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Example and success criteria
+      description: A public/synthetic example, sketch or expected output helps. Omit identifying recordings and private information.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or current workaround

@@ -1,0 +1,43 @@
+name: Result or reproducibility question
+description: Investigate numerical disagreement, missing results or source provenance.
+title: "[Results] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Numerical disagreement can reflect inputs, calibration, tracking, timing or an implementation issue.
+        Report observations and source identities so these can be distinguished. Use approved public or synthetic evidence only.
+  - type: input
+    id: version
+    attributes:
+      label: App version and source/package identity
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Dataset, session and selected results
+      description: Include session revision, trial/series IDs, Processing RUN and estimator, relevant E1/E2/E3 tracking revisions, and Methods parameter/timing parent RUNs. State unknown fields rather than guessing; omit private filenames or subject identifiers.
+    validations:
+      required: true
+  - type: textarea
+    id: settings
+    attributes:
+      label: Relevant settings and changes
+      description: Calibration interval and time reference, geometry source, video timing, tracker, inclusion/validity filters and changed parameters. Say whether this is saved output, Preview or a committed RUN.
+    validations:
+      required: true
+  - type: textarea
+    id: discrepancy
+    attributes:
+      label: Observed result and comparison
+      description: Give the metric, units, sensor/trial, frame or time interval, expected result and basis for that expectation. Distinguish registered agreement from independent accuracy.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction steps and shareable evidence
+      description: Provide a minimal example or redacted numerical excerpt and relevant figure/export manifest. Include whether repeated with unchanged settings; no fresh rerun is required just to submit this issue.
+    validations:
+      required: true

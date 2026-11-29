@@ -1,0 +1,840 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.imulyzer.invalid/schema/trials-1.0.0.json",
+  "title": "IMUlyzer retained corpus trial manifest",
+  "description": "Schema for evidence-scoped CSV/video associations. Passing this schema does not make video ground truth.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "corpus_id",
+    "generated_by",
+    "path_base",
+    "confidence_scale",
+    "evidence_policy",
+    "acquisition_model",
+    "supporting_artifacts",
+    "videos",
+    "unmatched_video_events",
+    "trials",
+    "corpus_limitations",
+    "validation_requirements"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "trials.schema.json"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "corpus_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generated_by": {
+      "type": "string",
+      "minLength": 1
+    },
+    "path_base": {
+      "const": "repository_root"
+    },
+    "confidence_scale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "high",
+        "moderate",
+        "low",
+        "unknown"
+      ],
+      "properties": {
+        "high": {
+          "type": "string"
+        },
+        "moderate": {
+          "type": "string"
+        },
+        "low": {
+          "type": "string"
+        },
+        "unknown": {
+          "type": "string"
+        }
+      }
+    },
+    "evidence_policy": {
+      "$ref": "#/$defs/evidencePolicy"
+    },
+    "acquisition_model": {
+      "$ref": "#/$defs/acquisitionModel"
+    },
+    "supporting_artifacts": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "$ref": "#/$defs/supportingArtifact"
+      }
+    },
+    "videos": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "$ref": "#/$defs/video"
+      }
+    },
+    "unmatched_video_events": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/unmatchedEvent"
+      }
+    },
+    "trials": {
+      "type": "array",
+      "minItems": 22,
+      "maxItems": 22,
+      "items": {
+        "$ref": "#/$defs/trial"
+      }
+    },
+    "corpus_limitations": {
+      "type": "array",
+      "minItems": 10,
+      "items": {
+        "$ref": "#/$defs/limitation"
+      }
+    },
+    "validation_requirements": {
+      "type": "object",
+      "required": [
+        "timing",
+        "sensor_and_segment_calibration",
+        "biomechanics_reference",
+        "attachment_and_soft_tissue",
+        "dataset_generalization",
+        "acceptance_threshold_policy"
+      ],
+      "properties": {
+        "timing": {
+          "$ref": "#/$defs/validationBlock"
+        },
+        "sensor_and_segment_calibration": {
+          "$ref": "#/$defs/validationBlock"
+        },
+        "biomechanics_reference": {
+          "$ref": "#/$defs/validationBlock"
+        },
+        "attachment_and_soft_tissue": {
+          "$ref": "#/$defs/validationBlock"
+        },
+        "dataset_generalization": {
+          "$ref": "#/$defs/validationBlock"
+        },
+        "acceptance_threshold_policy": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "confidenceLevel": {
+      "enum": [
+        "high",
+        "moderate",
+        "low",
+        "unknown"
+      ]
+    },
+    "fileIdentity": {
+      "type": "object",
+      "required": [
+        "path",
+        "size_bytes",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "candidateWindow": {
+      "type": "object",
+      "required": [
+        "start_s",
+        "end_s",
+        "boundary_uncertainty_s",
+        "status"
+      ],
+      "properties": {
+        "start_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "end_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "boundary_rounding_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "boundary_uncertainty_s": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "status": {
+          "const": "approximate_not_synchronized"
+        }
+      }
+    },
+    "evidencePolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "corpus_scope",
+        "participant_count",
+        "session_count",
+        "attachment_configuration_count",
+        "independent_remount_count",
+        "technical_trial_count",
+        "biological_replicate_count",
+        "video_role",
+        "video_is_ground_truth",
+        "hardware_synchronization_present",
+        "anatomical_ground_truth_present",
+        "allowed_uses",
+        "prohibited_inferences"
+      ],
+      "properties": {
+        "corpus_scope": {
+          "type": "string"
+        },
+        "participant_count": {
+          "const": 1
+        },
+        "session_count": {
+          "const": 1
+        },
+        "attachment_configuration_count": {
+          "const": 1
+        },
+        "independent_remount_count": {
+          "const": 0
+        },
+        "technical_trial_count": {
+          "const": 22
+        },
+        "biological_replicate_count": {
+          "const": 1
+        },
+        "video_role": {
+          "const": "observational_context_and_candidate_phase_reference"
+        },
+        "video_is_ground_truth": {
+          "const": false
+        },
+        "hardware_synchronization_present": {
+          "const": false
+        },
+        "anatomical_ground_truth_present": {
+          "const": false
+        },
+        "allowed_uses": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "prohibited_inferences": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "acquisitionModel": {
+      "type": "object",
+      "required": [
+        "participant_id",
+        "participant_metadata_available",
+        "session_date",
+        "session_date_status",
+        "session_count",
+        "attachment_left_in_place",
+        "device_family",
+        "sensor_identity",
+        "series"
+      ],
+      "properties": {
+        "participant_id": {
+          "type": "string"
+        },
+        "participant_metadata_available": {
+          "const": false
+        },
+        "session_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "session_date_status": {
+          "const": "reported_in_retained_narrative_not_encoded_in_raw_clocks"
+        },
+        "session_count": {
+          "const": 1
+        },
+        "attachment_left_in_place": {
+          "const": true
+        },
+        "device_family": {
+          "type": "string"
+        },
+        "sensor_identity": {
+          "type": "object",
+          "required": [
+            "node_ids",
+            "intended_surface_order",
+            "intended_level_mapping",
+            "mapping_basis",
+            "mapping_status",
+            "anatomical_correspondence_validated",
+            "stale_conflict_note"
+          ],
+          "properties": {
+            "node_ids": {
+              "const": [
+                "S1",
+                "S2",
+                "S3",
+                "S4",
+                "S5",
+                "S6",
+                "S7",
+                "S8"
+              ]
+            },
+            "intended_surface_order": {
+              "const": "cranial_to_caudal"
+            },
+            "intended_level_mapping": {
+              "type": "array",
+              "minItems": 8,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "node_id",
+                  "investigator_label",
+                  "x_mm",
+                  "y_mm"
+                ],
+                "properties": {
+                  "node_id": {
+                    "pattern": "^S[1-8]$"
+                  },
+                  "investigator_label": {
+                    "pattern": "^C[0-7]$"
+                  },
+                  "x_mm": {
+                    "type": "number"
+                  },
+                  "y_mm": {
+                    "type": "number"
+                  }
+                }
+              }
+            },
+            "mapping_basis": {
+              "type": "string"
+            },
+            "mapping_status": {
+              "const": "investigator_confirmed_intended_placement_not_imaging_verified"
+            },
+            "anatomical_correspondence_validated": {
+              "const": false
+            },
+            "stale_conflict_note": {
+              "type": "string"
+            }
+          }
+        },
+        "series": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "series_id",
+              "csv_trial_count",
+              "raw_video_id"
+            ],
+            "properties": {
+              "series_id": {
+                "enum": [
+                  "E1",
+                  "E2",
+                  "E3"
+                ]
+              },
+              "csv_trial_count": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "raw_video_id": {
+                "enum": [
+                  "E1",
+                  "E2",
+                  "E3"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "supportingArtifact": {
+      "type": "object",
+      "required": [
+        "artifact_id",
+        "path",
+        "role",
+        "ground_truth"
+      ],
+      "properties": {
+        "artifact_id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "role": {
+          "type": "string"
+        },
+        "units": {
+          "type": "string"
+        },
+        "ground_truth": {
+          "const": false
+        },
+        "calibration_status": {
+          "type": "string"
+        }
+      }
+    },
+    "video": {
+      "type": "object",
+      "required": [
+        "video_id",
+        "raw_filename",
+        "legacy_audit_alias",
+        "alias_note",
+        "source",
+        "observed_video",
+        "visible_motion",
+        "pose_landmarks",
+        "evidence_role",
+        "ground_truth",
+        "hardware_synchronized"
+      ],
+      "properties": {
+        "video_id": {
+          "enum": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        },
+          "raw_filename": {
+            "pattern": "^E[123]\\.(?:MOV|mov|mp4)$"
+          },
+        "legacy_audit_alias": {
+          "enum": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        "alias_note": {
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/fileIdentity"
+        },
+        "observed_video": {
+          "type": "object",
+          "required": [
+            "duration_s",
+            "frame_count",
+            "encoded_width_px",
+            "encoded_height_px",
+            "rotation_metadata_deg",
+            "presentation_timestamps_variable",
+            "wall_clock_or_local_recording_time_present"
+          ],
+          "properties": {
+            "duration_s": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "frame_count": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "encoded_width_px": {
+              "const": 1920
+            },
+            "encoded_height_px": {
+              "const": 1080
+            },
+            "rotation_metadata_deg": {
+              "enum": [0, 90, 180, 270]
+            },
+            "presentation_timestamps_variable": {
+              "type": "boolean"
+            },
+            "wall_clock_or_local_recording_time_present": {
+              "const": false
+            }
+          }
+        },
+        "visible_motion": {
+          "type": "object"
+        },
+        "pose_landmarks": {
+          "type": "object",
+          "required": [
+            "optional",
+            "path",
+            "mapped_raw_video_id",
+            "role",
+            "calibration_status",
+            "caveats"
+          ],
+          "properties": {
+            "optional": {
+              "const": true
+            },
+            "path": {
+              "type": "string"
+            },
+            "mapped_raw_video_id": {
+              "enum": [
+                "E1",
+                "E2",
+                "E3"
+              ]
+            },
+            "role": {
+              "const": "retrospective_monocular_2d_phase_proxy"
+            },
+            "calibration_status": {
+              "const": "uncalibrated_not_ground_truth"
+            },
+            "caveats": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "evidence_role": {
+          "const": "observational_context_and_candidate_phase_reference"
+        },
+        "ground_truth": {
+          "const": false
+        },
+        "hardware_synchronized": {
+          "const": false
+        }
+      }
+    },
+    "trial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "trial_id",
+        "series_id",
+        "acquisition_order_within_series",
+        "analytical_unit",
+        "source_csv",
+        "movement",
+        "video_association"
+      ],
+      "properties": {
+        "trial_id": {
+          "pattern": "^E[123]_[1-8]$"
+        },
+        "series_id": {
+          "enum": [
+            "E1",
+            "E2",
+            "E3"
+          ]
+        },
+        "acquisition_order_within_series": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "analytical_unit": {
+          "const": "technical_movement_recording"
+        },
+        "source_csv": {
+          "allOf": [
+            {
+              "$ref": "#/$defs/fileIdentity"
+            },
+            {
+              "type": "object",
+              "required": [
+                "observed_csv"
+              ],
+              "properties": {
+                "observed_csv": {
+                  "type": "object"
+                }
+              }
+            }
+          ]
+        },
+        "movement": {
+          "type": "object",
+          "required": [
+            "direction_label",
+            "direction_semantics",
+            "direction_confidence"
+          ],
+          "properties": {
+            "direction_label": {
+              "enum": [
+                "extension_to_flexion",
+                "flexion_to_extension"
+              ]
+            },
+            "direction_semantics": {
+              "type": "string"
+            },
+            "direction_confidence": {
+              "type": "object",
+              "required": [
+                "level",
+                "evidence",
+                "limitations"
+              ],
+              "properties": {
+                "level": {
+                  "$ref": "#/$defs/confidenceLevel"
+                },
+                "evidence": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "limitations": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "video_association": {
+          "type": "object",
+          "required": [
+            "video_id",
+            "legacy_audit_alias",
+            "visible_event_order",
+            "candidate_active_transition_pts_s",
+            "association_confidence",
+            "timing_confidence",
+            "manually_verified_sync_offset_s",
+            "manually_verified_clock_drift_ppm"
+          ],
+          "properties": {
+            "video_id": {
+              "enum": [
+                "E1",
+                "E2",
+                "E3"
+              ]
+            },
+            "legacy_audit_alias": {
+              "enum": [
+                "V1",
+                "V2",
+                "V3"
+              ]
+            },
+            "visible_event_order": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9
+            },
+            "candidate_active_transition_pts_s": {
+              "$ref": "#/$defs/candidateWindow"
+            },
+            "association_confidence": {
+              "type": "object"
+            },
+            "timing_confidence": {
+              "type": "object"
+            },
+            "manually_verified_sync_offset_s": {
+              "type": "null"
+            },
+            "manually_verified_clock_drift_ppm": {
+              "type": "null"
+            }
+          }
+        }
+      }
+    },
+    "unmatchedEvent": {
+      "type": "object",
+      "required": [
+        "event_id",
+        "video_id",
+        "visible_event_order",
+        "direction_label",
+        "candidate_active_transition_pts_s",
+        "csv_partner",
+        "disposition",
+        "confidence"
+      ],
+      "properties": {
+        "event_id": {
+          "type": "string"
+        },
+        "video_id": {
+          "const": "E3"
+        },
+        "visible_event_order": {
+          "const": 6
+        },
+        "direction_label": {
+          "const": "flexion_to_extension"
+        },
+        "candidate_active_transition_pts_s": {
+          "$ref": "#/$defs/candidateWindow"
+        },
+        "csv_partner": {
+          "type": "null"
+        },
+        "disposition": {
+          "const": "excluded_from_trial_mapping"
+        },
+        "confidence": {
+          "type": "object"
+        }
+      }
+    },
+    "limitation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "statement"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "validationBlock": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "const": "not_met"
+        },
+        "acceptance_before_synchronized_comparison": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "acceptance_before_segment_kinematics": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "acceptance_before_external_accuracy_claims": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "acceptance_before_vertebral_claims": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "acceptance_before_anatomical_inference": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "acceptance_before_population_or_clinical_claims": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+name: Bug report
+description: Report an application, saved-session, runtime or export failure.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe one reproducible problem. Review attachments and logs before sharing;
+        omit identifying recordings, credentials and personal paths. A small synthetic example is welcome.
+  - type: input
+    id: version
+    attributes:
+      label: App version and source/package identity
+      description: Include Help/About version and the source commit or package manifest hash if known.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows version, portable or source installation; Python version for source installs. For tracking or 3D, add backend, runtime version and GPU/driver if relevant.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected area
+      options:
+        - Startup or installation
+        - Sessions or saving/loading
+        - Data or calibration
+        - Processing
+        - Video or tracking runtime
+        - 3D
+        - Methods
+        - Analysis or export
+        - Help or documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the starting state, actions and whether it happens consistently. Do not close a busy app solely to reproduce a problem.
+      placeholder: "1. Open ...\n2. Select ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Error, logs and screenshots
+      description: Paste the exact error and relevant redacted excerpts; include session revision and selected result IDs if relevant. Full private session archives are not needed.

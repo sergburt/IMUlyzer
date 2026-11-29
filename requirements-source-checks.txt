@@ -1,0 +1,3 @@
+# Additional dependency for Windows PE/native-file audit tests.
+# Development/runtime requirements remain in pyproject.toml and requirements-lock.txt.
+pefile==2024.8.26

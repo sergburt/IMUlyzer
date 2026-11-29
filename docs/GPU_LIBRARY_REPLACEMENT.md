@@ -1,0 +1,9 @@
+# Library sources and replacement
+
+In the portable, open source/third-party/sources/ for the source archives and source/third-party/recipes/ and retained-evidence/ for build and replacement materials. source/third-party/source-archives.json lists their checksums. Source obligations in Help gives the location of the archives. The editable application is in source/editable-app/ and source/IMUlyzer-1.0.0-source.zip.
+
+To exercise applicable library replacement rights, close the application and work in a separate writable copy. Build compatible Windows x64 libraries for the matching ABI. Keep interdependent bindings, plugins and runtime DLLs together. Qt and its plugins are in app/PySide6/, Shiboken in app/shiboken6/, and PyAV uses app/av/ and the matching repaired names in app/av.libs/. OpenCV's video plugin embeds a separate FFmpeg build. Use the retained OpenCV relink recipe for that plugin. The independent worker environments are in neural/profiles/torch/python/ and neural/profiles/jax/python/.
+
+Test replacements using a disposable session. Exercise the relevant reader, frame timestamps, processing or display feature. Release checksums identify our supplied files. Modified files have different hashes. Keep the licenses, notices and corresponding sources required by the relevant component when distributing a modified copy.
+
+For the Qt PDF widgets library in app/PySide6/Qt6PdfWidgets.dll, the Qt 6.11.0 package record is source/third-party/retained-evidence/application-native/qt-sdk-review-v2/sbom/qtpdf-6.11.0.spdx.json. The recorded unsigned image has SHA-1 751fc250909a27d2a814ad79c77d4646895d71ee. Qt Multimedia's shared FFmpeg libraries have their own build evidence under application-native/qt-ffmpeg-recipe/. PyAV loads its own FFmpeg libraries. PDFium notices ship with the pypdfium2 distribution and are also indexed in the offline license center.

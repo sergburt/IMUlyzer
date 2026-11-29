@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "backend_id": "spatialtrackerv2",
+  "display_name": "SpatialTrackerV2",
+  "operational_mode": "conditional_feasibility",
+  "upstream": {
+    "repository_url": "https://github.com/henry123-boy/SpaTrackerV2",
+    "license": "CC-BY-NC-4.0",
+    "required_repository_files": [
+      "inference.py",
+      "models/SpaTrackV2/models/predictor.py"
+    ]
+  },
+  "environment": {
+    "python_major_minor": [3, 11],
+    "torch": "2.4.1",
+    "torchvision": "0.19.1",
+    "torchaudio": "2.4.1",
+    "pytorch_wheel_index": "https://download.pytorch.org/whl/cu124",
+    "required_modules": {
+      "albumentations": "albumentations",
+      "decord": "decord",
+      "easydict": "easydict",
+      "einops": "einops",
+      "einx": "einx",
+      "flow-vis": "flow_vis",
+      "gdown": "gdown",
+      "gradio": "gradio",
+      "huggingface-hub": "huggingface_hub",
+      "hydra-core": "hydra",
+      "jaxtyping": "jaxtyping",
+      "kornia": "kornia",
+      "matplotlib": "matplotlib",
+      "mediapy": "mediapy",
+      "moviepy": "moviepy.editor",
+      "omegaconf": "omegaconf",
+      "opencv-python-headless": "cv2",
+      "pillow": "PIL",
+      "plotly": "plotly",
+      "prettytable": "prettytable",
+      "pyceres": "pyceres",
+      "pycolmap": "pycolmap",
+      "pydantic": "pydantic",
+      "pyjwt": "jwt",
+      "pyyaml": "yaml",
+      "ray": "ray",
+      "rich": "rich",
+      "safetensors": "safetensors",
+      "scikit-image": "skimage",
+      "scikit-learn": "sklearn",
+      "segment-anything": "segment_anything",
+      "timm": "timm",
+      "tqdm": "tqdm",
+      "transformers": "transformers",
+      "utils3d": "utils3d",
+      "xformers": "xformers"
+    }
+  },
+  "checkpoints": {
+    "front": "Yuxihenry/SpatialTrackerV2_Front",
+    "offline": "Yuxihenry/SpatialTrackerV2-Offline"
+  },
+  "hardware": {
+    "official_rgb_autocast_dtype": "torch.bfloat16",
+    "bf16_required_for_unmodified_official_rgb_path": true
+  },
+  "readiness": {
+    "end_to_end_endpoint_inference_required": true
+  },
+  "scientific_output": {
+    "depth_label": "model-inferred monocular depth diagnostic (not measured physical depth)",
+    "depth_is_measured": false
+  }
+}

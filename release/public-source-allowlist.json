@@ -1,0 +1,3329 @@
+{
+  "schema": 1,
+  "review_date": "2026-11-01",
+  "scope": "Application source for the release; full data/results/runtime supplied as separate release components",
+  "files": [
+    {
+      "source": "src/cervical_imu_lab/services/approved_article_artwork.py",
+      "target": "src/cervical_imu_lab/services/approved_article_artwork.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/resources/article/flexion.png",
+      "target": "src/cervical_imu_lab/resources/article/flexion.png",
+      "approved_png_sha256": "55533fb71eb4715910752aaf50332edd9cb4fb7682f5d21848350ab15f1261b7"
+    },
+    {
+      "source": "src/cervical_imu_lab/resources/article/extension.png",
+      "target": "src/cervical_imu_lab/resources/article/extension.png",
+      "approved_png_sha256": "6cb90890bebdc8aaed434baf1450957b7326c1c5c7479cb054983476a58a6d5a"
+    },
+    {
+      "source": "src/cervical_imu_lab/resources/article/README.md",
+      "target": "src/cervical_imu_lab/resources/article/README.md"
+    },
+    {
+      "source": "tests/test_approved_article_artwork.py",
+      "target": "tests/test_approved_article_artwork.py"
+    },
+    {
+      "source": ".github/ISSUE_TEMPLATE/bug_report.yml",
+      "target": ".github/ISSUE_TEMPLATE/bug_report.yml"
+    },
+    {
+      "source": ".github/ISSUE_TEMPLATE/config.yml",
+      "target": ".github/ISSUE_TEMPLATE/config.yml"
+    },
+    {
+      "source": ".github/ISSUE_TEMPLATE/feature_request.yml",
+      "target": ".github/ISSUE_TEMPLATE/feature_request.yml"
+    },
+    {
+      "source": ".github/ISSUE_TEMPLATE/result_question.yml",
+      "target": ".github/ISSUE_TEMPLATE/result_question.yml"
+    },
+    {
+      "source": "release/public-source/gitignore.txt",
+      "target": ".gitignore"
+    },
+    {
+      "source": "release/public-source/BUILDING.md",
+      "target": "BUILDING.md"
+    },
+    {
+      "source": "CITATION.cff",
+      "target": "CITATION.cff"
+    },
+    {
+      "source": "CervicalIMULab.py",
+      "target": "CervicalIMULab.py"
+    },
+    {
+      "source": "LICENSE",
+      "target": "LICENSE"
+    },
+    {
+      "source": "LICENSE_SCOPE.md",
+      "target": "LICENSE_SCOPE.md"
+    },
+    {
+      "source": "NOTICE",
+      "target": "NOTICE"
+    },
+    {
+      "source": "release/public-source/README.md",
+      "target": "README.md"
+    },
+    {
+      "source": "build_windows.ps1",
+      "target": "build_windows.ps1"
+    },
+    {
+      "source": "build_windows_bundle.ps1",
+      "target": "build_windows_bundle.ps1"
+    },
+    {
+      "source": "config/trials.schema.json",
+      "target": "config/trials.schema.json"
+    },
+    {
+      "source": "docs/ARCHITECTURE.md",
+      "target": "docs/ARCHITECTURE.md"
+    },
+    {
+      "source": "docs/SCIENTIFIC_CONTRACT.md",
+      "target": "docs/SCIENTIFIC_CONTRACT.md"
+    },
+    {
+      "source": "docs/MESA_LLVM_NOTICES.txt",
+      "target": "docs/MESA_LLVM_NOTICES.txt"
+    },
+    {
+      "source": "docs/USER_GUIDE.md",
+      "target": "docs/USER_GUIDE.md"
+    },
+    {
+      "source": "install.ps1",
+      "target": "install.ps1"
+    },
+    {
+      "source": "pyproject.toml",
+      "target": "pyproject.toml"
+    },
+    {
+      "source": "release/PUBLIC_SOURCE.md",
+      "target": "release/PUBLIC_SOURCE.md"
+    },
+    {
+      "source": "release/public-source-allowlist.json",
+      "target": "release/public-source-allowlist.json"
+    },
+    {
+      "source": "release/public-source/BUILDING.md",
+      "target": "release/public-source/BUILDING.md"
+    },
+    {
+      "source": "release/public-source/README.md",
+      "target": "release/public-source/README.md"
+    },
+    {
+      "source": "release/public-source/REPOSITORY_DESCRIPTION.txt",
+      "target": "release/public-source/REPOSITORY_DESCRIPTION.txt"
+    },
+    {
+      "source": "release/public-source/gitignore.txt",
+      "target": "release/public-source/gitignore.txt"
+    },
+    {
+      "source": "release/public-source/requirements-source-checks.txt",
+      "target": "release/public-source/requirements-source-checks.txt"
+    },
+    {
+      "source": "requirements-lock.txt",
+      "target": "requirements-lock.txt"
+    },
+    {
+      "source": "release/public-source/requirements-source-checks.txt",
+      "target": "requirements-source-checks.txt"
+    },
+    {
+      "source": "run_app.cmd",
+      "target": "run_app.cmd"
+    },
+    {
+      "source": "run_app.ps1",
+      "target": "run_app.ps1"
+    },
+    {
+      "source": "run_tests.ps1",
+      "target": "run_tests.ps1"
+    },
+    {
+      "source": "scripts/GpuPackageLauncher.cs",
+      "target": "scripts/GpuPackageLauncher.cs"
+    },
+    {
+      "source": "scripts/assemble_apache_candidate.py",
+      "target": "scripts/assemble_apache_candidate.py"
+    },
+    {
+      "source": "scripts/assemble_diagnostic_followup.py",
+      "target": "scripts/assemble_diagnostic_followup.py"
+    },
+    {
+      "source": "scripts/assemble_neural_candidate.py",
+      "target": "scripts/assemble_neural_candidate.py"
+    },
+    {
+      "source": "scripts/assemble_release_evidence.py",
+      "target": "scripts/assemble_release_evidence.py"
+    },
+    {
+      "source": "scripts/attach_neural_source_supplement.py",
+      "target": "scripts/attach_neural_source_supplement.py"
+    },
+    {
+      "source": "scripts/audit_apache_feasibility.py",
+      "target": "scripts/audit_apache_feasibility.py"
+    },
+    {
+      "source": "scripts/audit_microsoft_runtime_signatures.ps1",
+      "target": "scripts/audit_microsoft_runtime_signatures.ps1"
+    },
+    {
+      "source": "scripts/audit_neural_boundary.py",
+      "target": "scripts/audit_neural_boundary.py"
+    },
+    {
+      "source": "scripts/audit_neural_native_origins.py",
+      "target": "scripts/audit_neural_native_origins.py"
+    },
+    {
+      "source": "scripts/audit_neural_release.py",
+      "target": "scripts/audit_neural_release.py"
+    },
+    {
+      "source": "scripts/audit_pyinstaller_modules.py",
+      "target": "scripts/audit_pyinstaller_modules.py"
+    },
+    {
+      "source": "scripts/audit_release_payload.py",
+      "target": "scripts/audit_release_payload.py"
+    },
+    {
+      "source": "scripts/benchmark_active_sidecar_scaling.py",
+      "target": "scripts/benchmark_active_sidecar_scaling.py"
+    },
+    {
+      "source": "scripts/benchmark_analysis_pregeneration.py",
+      "target": "scripts/benchmark_analysis_pregeneration.py"
+    },
+    {
+      "source": "scripts/benchmark_analysis_preview.py",
+      "target": "scripts/benchmark_analysis_preview.py"
+    },
+    {
+      "source": "scripts/benchmark_canonical_loading.py",
+      "target": "scripts/benchmark_canonical_loading.py"
+    },
+    {
+      "source": "scripts/benchmark_content_guard.py",
+      "target": "scripts/benchmark_content_guard.py"
+    },
+    {
+      "source": "scripts/benchmark_guard_contention.py",
+      "target": "scripts/benchmark_guard_contention.py"
+    },
+    {
+      "source": "scripts/benchmark_guard_latency.py",
+      "target": "scripts/benchmark_guard_latency.py"
+    },
+    {
+      "source": "scripts/benchmark_metadata_open.py",
+      "target": "scripts/benchmark_metadata_open.py"
+    },
+    {
+      "source": "scripts/benchmark_methods_bundle_restore.py",
+      "target": "scripts/benchmark_methods_bundle_restore.py"
+    },
+    {
+      "source": "scripts/benchmark_methods_reuse.py",
+      "target": "scripts/benchmark_methods_reuse.py"
+    },
+    {
+      "source": "scripts/benchmark_qt_worker_wait.py",
+      "target": "scripts/benchmark_qt_worker_wait.py"
+    },
+    {
+      "source": "scripts/benchmark_saved_processing_overlay.py",
+      "target": "scripts/benchmark_saved_processing_overlay.py"
+    },
+    {
+      "source": "scripts/benchmark_session_history_scaling.py",
+      "target": "scripts/benchmark_session_history_scaling.py"
+    },
+    {
+      "source": "scripts/benchmark_session_restore.py",
+      "target": "scripts/benchmark_session_restore.py"
+    },
+    {
+      "source": "scripts/benchmark_tracking_history_scaling.py",
+      "target": "scripts/benchmark_tracking_history_scaling.py"
+    },
+    {
+      "source": "scripts/benchmark_validation_generation.py",
+      "target": "scripts/benchmark_validation_generation.py"
+    },
+    {
+      "source": "scripts/build_ffmpeg_lgpl.sh",
+      "target": "scripts/build_ffmpeg_lgpl.sh"
+    },
+    {
+      "source": "scripts/build_modified_qtsvg.ps1",
+      "target": "scripts/build_modified_qtsvg.ps1"
+    },
+    {
+      "source": "scripts/build_opencv_ipp_free.ps1",
+      "target": "scripts/build_opencv_ipp_free.ps1"
+    },
+    {
+      "source": "scripts/build_opencv_ipp_free_wheel.ps1",
+      "target": "scripts/build_opencv_ipp_free_wheel.ps1"
+    },
+    {
+      "source": "scripts/build_opencv_relink_probe.ps1",
+      "target": "scripts/build_opencv_relink_probe.ps1"
+    },
+    {
+      "source": "scripts/check_apache_payload.py",
+      "target": "scripts/check_apache_payload.py"
+    },
+    {
+      "source": "scripts/cmake/FindFFMPEG.cmake",
+      "target": "scripts/cmake/FindFFMPEG.cmake"
+    },
+    {
+      "source": "scripts/cmake/opencv-ipp-free-wheel-version.patch",
+      "target": "scripts/cmake/opencv-ipp-free-wheel-version.patch"
+    },
+    {
+      "source": "scripts/cmake/qtsvg-replacement-marker.patch",
+      "target": "scripts/cmake/qtsvg-replacement-marker.patch"
+    },
+    {
+      "source": "scripts/collect_neural_embedded_evidence.py",
+      "target": "scripts/collect_neural_embedded_evidence.py"
+    },
+    {
+      "source": "scripts/collect_neural_source_evidence.py",
+      "target": "scripts/collect_neural_source_evidence.py"
+    },
+    {
+      "source": "scripts/collect_third_party.py",
+      "target": "scripts/collect_third_party.py"
+    },
+    {
+      "source": "scripts/compare_neural_predictions.py",
+      "target": "scripts/compare_neural_predictions.py"
+    },
+    {
+      "source": "scripts/copy_apache_source.py",
+      "target": "scripts/copy_apache_source.py"
+    },
+    {
+      "source": "scripts/export_public_source.py",
+      "target": "scripts/export_public_source.py"
+    },
+    {
+      "source": "scripts/fetch_license_evidence.py",
+      "target": "scripts/fetch_license_evidence.py"
+    },
+    {
+      "source": "scripts/fetch_qt_sdk_evidence.py",
+      "target": "scripts/fetch_qt_sdk_evidence.py"
+    },
+    {
+      "source": "scripts/finalize_neural_evidence.py",
+      "target": "scripts/finalize_neural_evidence.py"
+    },
+    {
+      "source": "scripts/finish_validation_benchmark.py",
+      "target": "scripts/finish_validation_benchmark.py"
+    },
+    {
+      "source": "scripts/gpu_package_launcher.ps1",
+      "target": "scripts/gpu_package_launcher.ps1"
+    },
+    {
+      "source": "scripts/inspect_source_packages.py",
+      "target": "scripts/inspect_source_packages.py"
+    },
+    {
+      "source": "scripts/integrate_gpu_package.py",
+      "target": "scripts/integrate_gpu_package.py"
+    },
+    {
+      "source": "scripts/prepare_gpu_terms_pack.py",
+      "target": "scripts/prepare_gpu_terms_pack.py"
+    },
+    {
+      "source": "scripts/probe_apache_qt_boundary.py",
+      "target": "scripts/probe_apache_qt_boundary.py"
+    },
+    {
+      "source": "scripts/probe_opencv_replacement.py",
+      "target": "scripts/probe_opencv_replacement.py"
+    },
+    {
+      "source": "scripts/probe_qt_replacement.py",
+      "target": "scripts/probe_qt_replacement.py"
+    },
+    {
+      "source": "scripts/probe_release_video.py",
+      "target": "scripts/probe_release_video.py"
+    },
+    {
+      "source": "scripts/profile_model3d_first_show.py",
+      "target": "scripts/profile_model3d_first_show.py"
+    },
+    {
+      "source": "scripts/pyinstaller_hooks/hook-PySide6.QtGui.py",
+      "target": "scripts/pyinstaller_hooks/hook-PySide6.QtGui.py"
+    },
+    {
+      "source": "scripts/pyinstaller_hooks/runtime_light_portable.py",
+      "target": "scripts/pyinstaller_hooks/runtime_light_portable.py"
+    },
+    {
+      "source": "scripts/qualify_portable_windows.ps1",
+      "target": "scripts/qualify_portable_windows.ps1"
+    },
+    {
+      "source": "scripts/register_methods_recovery.py",
+      "target": "scripts/register_methods_recovery.py"
+    },
+    {
+      "source": "scripts/release_source_cache.py",
+      "target": "scripts/release_source_cache.py"
+    },
+    {
+      "source": "scripts/render_qt_sdk_notices.py",
+      "target": "scripts/render_qt_sdk_notices.py"
+    },
+    {
+      "source": "scripts/review_embedded_notice_supplement.py",
+      "target": "scripts/review_embedded_notice_supplement.py"
+    },
+    {
+      "source": "scripts/review_non_neural_release.py",
+      "target": "scripts/review_non_neural_release.py"
+    },
+    {
+      "source": "scripts/review_python_openssl.py",
+      "target": "scripts/review_python_openssl.py"
+    },
+    {
+      "source": "scripts/review_qt_ffmpeg_recipe.py",
+      "target": "scripts/review_qt_ffmpeg_recipe.py"
+    },
+    {
+      "source": "scripts/review_qt_sdk.py",
+      "target": "scripts/review_qt_sdk.py"
+    },
+    {
+      "source": "scripts/review_vtk_sdk.py",
+      "target": "scripts/review_vtk_sdk.py"
+    },
+    {
+      "source": "scripts/review_vtk_sources.py",
+      "target": "scripts/review_vtk_sources.py"
+    },
+    {
+      "source": "scripts/shape_diagnostics.py",
+      "target": "scripts/shape_diagnostics.py"
+    },
+    {
+      "source": "scripts/stage_non_neural_evidence.py",
+      "target": "scripts/stage_non_neural_evidence.py"
+    },
+    {
+      "source": "scripts/stage_tap_runtime.py",
+      "target": "scripts/stage_tap_runtime.py"
+    },
+    {
+      "source": "scripts/verify_analysis_comparison_suite.py",
+      "target": "scripts/verify_analysis_comparison_suite.py"
+    },
+    {
+      "source": "scripts/verify_assembled_release.py",
+      "target": "scripts/verify_assembled_release.py"
+    },
+    {
+      "source": "scripts/verify_neural_candidate.py",
+      "target": "scripts/verify_neural_candidate.py"
+    },
+    {
+      "source": "scripts/verify_paired_analysis_boxplots.py",
+      "target": "scripts/verify_paired_analysis_boxplots.py"
+    },
+    {
+      "source": "scripts/verify_repeatability_gap.py",
+      "target": "scripts/verify_repeatability_gap.py"
+    },
+    {
+      "source": "scripts/verify_repeatability_update.py",
+      "target": "scripts/verify_repeatability_update.py"
+    },
+    {
+      "source": "scripts/verify_session_save.py",
+      "target": "scripts/verify_session_save.py"
+    },
+    {
+      "source": "scripts/verify_tapnext_forward.py",
+      "target": "scripts/verify_tapnext_forward.py"
+    },
+    {
+      "source": "scripts/verify_tapnext_pass_cache.py",
+      "target": "scripts/verify_tapnext_pass_cache.py"
+    },
+    {
+      "source": "scripts/verify_video_local_icc.py",
+      "target": "scripts/verify_video_local_icc.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/__init__.py",
+      "target": "src/cervical_imu_lab/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/__main__.py",
+      "target": "src/cervical_imu_lab/__main__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/apache_release_smoke.py",
+      "target": "src/cervical_imu_lab/apache_release_smoke.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/calibration/__init__.py",
+      "target": "src/cervical_imu_lab/calibration/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/calibration/functional_axis.py",
+      "target": "src/cervical_imu_lab/calibration/functional_axis.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/calibration/static.py",
+      "target": "src/cervical_imu_lab/calibration/static.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/calibration_thresholds.py",
+      "target": "src/cervical_imu_lab/calibration_thresholds.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/cli.py",
+      "target": "src/cervical_imu_lab/cli.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/coordinate_frames.py",
+      "target": "src/cervical_imu_lab/coordinate_frames.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/core_adapter.py",
+      "target": "src/cervical_imu_lab/core_adapter.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/domain/__init__.py",
+      "target": "src/cervical_imu_lab/domain/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/domain/models.py",
+      "target": "src/cervical_imu_lab/domain/models.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/__init__.py",
+      "target": "src/cervical_imu_lab/estimation/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/comparison_figure_data.py",
+      "target": "src/cervical_imu_lab/estimation/comparison_figure_data.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/comparison_runner.py",
+      "target": "src/cervical_imu_lab/estimation/comparison_runner.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/comparison_specs.py",
+      "target": "src/cervical_imu_lab/estimation/comparison_specs.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/corpus_comparison.py",
+      "target": "src/cervical_imu_lab/estimation/corpus_comparison.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/curve.py",
+      "target": "src/cervical_imu_lab/estimation/curve.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/experimental_constrained_inertial.py",
+      "target": "src/cervical_imu_lab/estimation/experimental_constrained_inertial.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/experimental_inertial.py",
+      "target": "src/cervical_imu_lab/estimation/experimental_inertial.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/experimental_linkage.py",
+      "target": "src/cervical_imu_lab/estimation/experimental_linkage.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/experimental_sliding.py",
+      "target": "src/cervical_imu_lab/estimation/experimental_sliding.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/geometry_providers.py",
+      "target": "src/cervical_imu_lab/estimation/geometry_providers.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/orientation.py",
+      "target": "src/cervical_imu_lab/estimation/orientation.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/pipeline.py",
+      "target": "src/cervical_imu_lab/estimation/pipeline.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/rotations.py",
+      "target": "src/cervical_imu_lab/estimation/rotations.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/scientific_array_contract.py",
+      "target": "src/cervical_imu_lab/estimation/scientific_array_contract.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/sensitivity.py",
+      "target": "src/cervical_imu_lab/estimation/sensitivity.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/estimation/video_reference.py",
+      "target": "src/cervical_imu_lab/estimation/video_reference.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/io/__init__.py",
+      "target": "src/cervical_imu_lab/io/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/io/alignment.py",
+      "target": "src/cervical_imu_lab/io/alignment.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/io/coordinates.py",
+      "target": "src/cervical_imu_lab/io/coordinates.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/io/delsys.py",
+      "target": "src/cervical_imu_lab/io/delsys.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/loading_diagnostics.py",
+      "target": "src/cervical_imu_lab/loading_diagnostics.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/loading_summary.py",
+      "target": "src/cervical_imu_lab/loading_summary.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/__init__.py",
+      "target": "src/cervical_imu_lab/persistence/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/atomic_json.py",
+      "target": "src/cervical_imu_lab/persistence/atomic_json.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/canonical_json.py",
+      "target": "src/cervical_imu_lab/persistence/canonical_json.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/comparison_bundle.py",
+      "target": "src/cervical_imu_lab/persistence/comparison_bundle.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/comparison_compact.py",
+      "target": "src/cervical_imu_lab/persistence/comparison_compact.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/export.py",
+      "target": "src/cervical_imu_lab/persistence/export.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/hashing.py",
+      "target": "src/cervical_imu_lab/persistence/hashing.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/methods_recovery.py",
+      "target": "src/cervical_imu_lab/persistence/methods_recovery.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/native_json_chunks.py",
+      "target": "src/cervical_imu_lab/persistence/native_json_chunks.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/project.py",
+      "target": "src/cervical_imu_lab/persistence/project.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/provenance.py",
+      "target": "src/cervical_imu_lab/persistence/provenance.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/session_history.py",
+      "target": "src/cervical_imu_lab/persistence/session_history.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/session_store.py",
+      "target": "src/cervical_imu_lab/persistence/session_store.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/shared_measurements_bundle.py",
+      "target": "src/cervical_imu_lab/persistence/shared_measurements_bundle.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/tracking_bundle.py",
+      "target": "src/cervical_imu_lab/persistence/tracking_bundle.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/verified_files.py",
+      "target": "src/cervical_imu_lab/persistence/verified_files.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/persistence/video_history.py",
+      "target": "src/cervical_imu_lab/persistence/video_history.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/release_diagnostics.py",
+      "target": "src/cervical_imu_lab/release_diagnostics.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/scientific_figures.py",
+      "target": "src/cervical_imu_lab/scientific_figures.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/__init__.py",
+      "target": "src/cervical_imu_lab/services/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/algorithm_adapter.py",
+      "target": "src/cervical_imu_lab/services/algorithm_adapter.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_artwork_style.py",
+      "target": "src/cervical_imu_lab/services/analysis_artwork_style.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_catalogue.py",
+      "target": "src/cervical_imu_lab/services/analysis_catalogue.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_comparison_data.py",
+      "target": "src/cervical_imu_lab/services/analysis_comparison_data.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_comparison_rendering.py",
+      "target": "src/cervical_imu_lab/services/analysis_comparison_rendering.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_direction_warnings.py",
+      "target": "src/cervical_imu_lab/services/analysis_direction_warnings.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_figure_cache.py",
+      "target": "src/cervical_imu_lab/services/analysis_figure_cache.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_figure_labels.py",
+      "target": "src/cervical_imu_lab/services/analysis_figure_labels.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_geometry.py",
+      "target": "src/cervical_imu_lab/services/analysis_geometry.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_geometry_rendering.py",
+      "target": "src/cervical_imu_lab/services/analysis_geometry_rendering.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_grid_blocks.py",
+      "target": "src/cervical_imu_lab/services/analysis_grid_blocks.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_repeatability_data.py",
+      "target": "src/cervical_imu_lab/services/analysis_repeatability_data.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_repeatability_gap.py",
+      "target": "src/cervical_imu_lab/services/analysis_repeatability_gap.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_repeatability_gap_rendering.py",
+      "target": "src/cervical_imu_lab/services/analysis_repeatability_gap_rendering.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_repeatability_rendering.py",
+      "target": "src/cervical_imu_lab/services/analysis_repeatability_rendering.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_retained_postures.py",
+      "target": "src/cervical_imu_lab/services/analysis_retained_postures.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_retained_postures_rendering.py",
+      "target": "src/cervical_imu_lab/services/analysis_retained_postures_rendering.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_selection.py",
+      "target": "src/cervical_imu_lab/services/analysis_selection.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_state_compatibility.py",
+      "target": "src/cervical_imu_lab/services/analysis_state_compatibility.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_styles.py",
+      "target": "src/cervical_imu_lab/services/analysis_styles.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/analysis_supplementary.py",
+      "target": "src/cervical_imu_lab/services/analysis_supplementary.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/article_export.py",
+      "target": "src/cervical_imu_lab/services/article_export.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/article_figure_fonts.py",
+      "target": "src/cervical_imu_lab/services/article_figure_fonts.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/article_figure_layout.py",
+      "target": "src/cervical_imu_lab/services/article_figure_layout.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/calibration_review.py",
+      "target": "src/cervical_imu_lab/services/calibration_review.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/comparison_figure_renderers.py",
+      "target": "src/cervical_imu_lab/services/comparison_figure_renderers.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/comparison_registry.py",
+      "target": "src/cervical_imu_lab/services/comparison_registry.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/data_setup.py",
+      "target": "src/cervical_imu_lab/services/data_setup.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/direction_sign.py",
+      "target": "src/cervical_imu_lab/services/direction_sign.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/endpoint_statistics.py",
+      "target": "src/cervical_imu_lab/services/endpoint_statistics.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/estimator_branches.py",
+      "target": "src/cervical_imu_lab/services/estimator_branches.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/estimator_overlays.py",
+      "target": "src/cervical_imu_lab/services/estimator_overlays.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/export.py",
+      "target": "src/cervical_imu_lab/services/export.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/figure_layout.py",
+      "target": "src/cervical_imu_lab/services/figure_layout.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/figure_presentation.py",
+      "target": "src/cervical_imu_lab/services/figure_presentation.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/figure_typography.py",
+      "target": "src/cervical_imu_lab/services/figure_typography.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/figure_view.py",
+      "target": "src/cervical_imu_lab/services/figure_view.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/generated_figure_artifact.py",
+      "target": "src/cervical_imu_lab/services/generated_figure_artifact.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/guard_hash.py",
+      "target": "src/cervical_imu_lab/services/guard_hash.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/guard_sequences.py",
+      "target": "src/cervical_imu_lab/services/guard_sequences.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/icc_statistics.py",
+      "target": "src/cervical_imu_lab/services/icc_statistics.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/immutable_result.py",
+      "target": "src/cervical_imu_lab/services/immutable_result.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/jobs.py",
+      "target": "src/cervical_imu_lab/services/jobs.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/legacy_chord_profiles.py",
+      "target": "src/cervical_imu_lab/services/legacy_chord_profiles.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/methods_evidence.py",
+      "target": "src/cervical_imu_lab/services/methods_evidence.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/methods_figure_labels.py",
+      "target": "src/cervical_imu_lab/services/methods_figure_labels.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/methods_figures.py",
+      "target": "src/cervical_imu_lab/services/methods_figures.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/methods_study.py",
+      "target": "src/cervical_imu_lab/services/methods_study.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/methods_video_preparation.py",
+      "target": "src/cervical_imu_lab/services/methods_video_preparation.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/model3d_figures.py",
+      "target": "src/cervical_imu_lab/services/model3d_figures.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/models.py",
+      "target": "src/cervical_imu_lab/services/models.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/native_comparison/__init__.py",
+      "target": "src/cervical_imu_lab/services/native_comparison/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/native_comparison/contract.py",
+      "target": "src/cervical_imu_lab/services/native_comparison/contract.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/native_comparison/sources.py",
+      "target": "src/cervical_imu_lab/services/native_comparison/sources.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/paired_boxplot_rendering.py",
+      "target": "src/cervical_imu_lab/services/paired_boxplot_rendering.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/paired_video_boxplots.py",
+      "target": "src/cervical_imu_lab/services/paired_video_boxplots.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/playback.py",
+      "target": "src/cervical_imu_lab/services/playback.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/preview_snapshot.py",
+      "target": "src/cervical_imu_lab/services/preview_snapshot.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/processing_geometry.py",
+      "target": "src/cervical_imu_lab/services/processing_geometry.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/processing_setup.py",
+      "target": "src/cervical_imu_lab/services/processing_setup.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/processing_video_evidence.py",
+      "target": "src/cervical_imu_lab/services/processing_video_evidence.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/rendered_figure_cache.py",
+      "target": "src/cervical_imu_lab/services/rendered_figure_cache.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/repeatability_statistics.py",
+      "target": "src/cervical_imu_lab/services/repeatability_statistics.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/run_ledger.py",
+      "target": "src/cervical_imu_lab/services/run_ledger.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/run_result_bundle.py",
+      "target": "src/cervical_imu_lab/services/run_result_bundle.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/scientific_figures.py",
+      "target": "src/cervical_imu_lab/services/scientific_figures.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/scientific_identity.py",
+      "target": "src/cervical_imu_lab/services/scientific_identity.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/sensitivity_views.py",
+      "target": "src/cervical_imu_lab/services/sensitivity_views.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/session_verification.py",
+      "target": "src/cervical_imu_lab/services/session_verification.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/session_workflow.py",
+      "target": "src/cervical_imu_lab/services/session_workflow.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/shared_video_export.py",
+      "target": "src/cervical_imu_lab/services/shared_video_export.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/shared_video_figure.py",
+      "target": "src/cervical_imu_lab/services/shared_video_figure.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/shared_video_registry.py",
+      "target": "src/cervical_imu_lab/services/shared_video_registry.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/supplementary_interactive.py",
+      "target": "src/cervical_imu_lab/services/supplementary_interactive.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/timing_sensitivity.py",
+      "target": "src/cervical_imu_lab/services/timing_sensitivity.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/tracking_chronology.py",
+      "target": "src/cervical_imu_lab/services/tracking_chronology.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/tracking_labels.py",
+      "target": "src/cervical_imu_lab/services/tracking_labels.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/tracking_library.py",
+      "target": "src/cervical_imu_lab/services/tracking_library.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/video_local_tangents.py",
+      "target": "src/cervical_imu_lab/services/video_local_tangents.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/video_trial_geometry.py",
+      "target": "src/cervical_imu_lab/services/video_trial_geometry.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/statistics/__init__.py",
+      "target": "src/cervical_imu_lab/statistics/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/statistics/comparison.py",
+      "target": "src/cervical_imu_lab/statistics/comparison.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/__init__.py",
+      "target": "src/cervical_imu_lab/ui/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/about_licenses.py",
+      "target": "src/cervical_imu_lab/ui/about_licenses.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/analysis_export_job.py",
+      "target": "src/cervical_imu_lab/ui/analysis_export_job.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/analysis_preview_job.py",
+      "target": "src/cervical_imu_lab/ui/analysis_preview_job.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/analysis_style_selector.py",
+      "target": "src/cervical_imu_lab/ui/analysis_style_selector.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/analysis_supplementary.py",
+      "target": "src/cervical_imu_lab/ui/analysis_supplementary.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/analysis_video_selection.py",
+      "target": "src/cervical_imu_lab/ui/analysis_video_selection.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/analysis_workspace.py",
+      "target": "src/cervical_imu_lab/ui/analysis_workspace.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/cad_sensor_centre.py",
+      "target": "src/cervical_imu_lab/ui/cad_sensor_centre.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/calibration_status.py",
+      "target": "src/cervical_imu_lab/ui/calibration_status.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/checkable_list.py",
+      "target": "src/cervical_imu_lab/ui/checkable_list.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/comparison_family_selector.py",
+      "target": "src/cervical_imu_lab/ui/comparison_family_selector.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/contour_diagnostics.py",
+      "target": "src/cervical_imu_lab/ui/contour_diagnostics.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/control_icons_rc.py",
+      "target": "src/cervical_imu_lab/ui/control_icons_rc.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/control_style.py",
+      "target": "src/cervical_imu_lab/ui/control_style.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/data_qc_workspace.py",
+      "target": "src/cervical_imu_lab/ui/data_qc_workspace.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/data_setup.py",
+      "target": "src/cervical_imu_lab/ui/data_setup.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/deferred_workspace.py",
+      "target": "src/cervical_imu_lab/ui/deferred_workspace.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/deferred_workspace_restore.py",
+      "target": "src/cervical_imu_lab/ui/deferred_workspace_restore.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/gui_garbage_collector.py",
+      "target": "src/cervical_imu_lab/ui/gui_garbage_collector.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/icons/controls.qrc",
+      "target": "src/cervical_imu_lab/ui/icons/controls.qrc"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/icons/spin-down.svg",
+      "target": "src/cervical_imu_lab/ui/icons/spin-down.svg"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/icons/spin-up.svg",
+      "target": "src/cervical_imu_lab/ui/icons/spin-up.svg"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/imu_comparison_workspace.py",
+      "target": "src/cervical_imu_lab/ui/imu_comparison_workspace.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/interface_scale.py",
+      "target": "src/cervical_imu_lab/ui/interface_scale.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/legacy_review_migration.py",
+      "target": "src/cervical_imu_lab/ui/legacy_review_migration.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/loading_figure_canvas.py",
+      "target": "src/cervical_imu_lab/ui/loading_figure_canvas.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/methods_run_binding.py",
+      "target": "src/cervical_imu_lab/ui/methods_run_binding.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/methods_session.py",
+      "target": "src/cervical_imu_lab/ui/methods_session.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/methods_shared_settings.py",
+      "target": "src/cervical_imu_lab/ui/methods_shared_settings.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/methods_video_preparation.py",
+      "target": "src/cervical_imu_lab/ui/methods_video_preparation.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/methods_video_reference.py",
+      "target": "src/cervical_imu_lab/ui/methods_video_reference.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/methods_workspace.py",
+      "target": "src/cervical_imu_lab/ui/methods_workspace.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/model3d_alignment_binding.py",
+      "target": "src/cervical_imu_lab/ui/model3d_alignment_binding.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/model3d_alignment_controller.py",
+      "target": "src/cervical_imu_lab/ui/model3d_alignment_controller.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/model3d_alignment_panel.py",
+      "target": "src/cervical_imu_lab/ui/model3d_alignment_panel.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/model3d_figure_export.py",
+      "target": "src/cervical_imu_lab/ui/model3d_figure_export.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/model3d_interference_scale.py",
+      "target": "src/cervical_imu_lab/ui/model3d_interference_scale.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/model3d_library.py",
+      "target": "src/cervical_imu_lab/ui/model3d_library.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/model3d_overlap_panel.py",
+      "target": "src/cervical_imu_lab/ui/model3d_overlap_panel.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/model3d_review.py",
+      "target": "src/cervical_imu_lab/ui/model3d_review.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/model3d_sources.py",
+      "target": "src/cervical_imu_lab/ui/model3d_sources.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/model3d_viewer.py",
+      "target": "src/cervical_imu_lab/ui/model3d_viewer.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/model3d_workspace.py",
+      "target": "src/cervical_imu_lab/ui/model3d_workspace.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/models.py",
+      "target": "src/cervical_imu_lab/ui/models.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/paired_video_review.py",
+      "target": "src/cervical_imu_lab/ui/paired_video_review.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/panel_preferences.py",
+      "target": "src/cervical_imu_lab/ui/panel_preferences.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/parameter_panel.py",
+      "target": "src/cervical_imu_lab/ui/parameter_panel.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/plotting.py",
+      "target": "src/cervical_imu_lab/ui/plotting.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/processing_estimators.py",
+      "target": "src/cervical_imu_lab/ui/processing_estimators.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/processing_geometry.py",
+      "target": "src/cervical_imu_lab/ui/processing_geometry.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/processing_setup.py",
+      "target": "src/cervical_imu_lab/ui/processing_setup.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/processing_tracking_results.py",
+      "target": "src/cervical_imu_lab/ui/processing_tracking_results.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/processing_video_overlay.py",
+      "target": "src/cervical_imu_lab/ui/processing_video_overlay.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/result_selection.py",
+      "target": "src/cervical_imu_lab/ui/result_selection.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/retired_workspace.py",
+      "target": "src/cervical_imu_lab/ui/retired_workspace.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/run_selector.py",
+      "target": "src/cervical_imu_lab/ui/run_selector.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/saved_figure_preview.py",
+      "target": "src/cervical_imu_lab/ui/saved_figure_preview.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/scientific_figure_canvas.py",
+      "target": "src/cervical_imu_lab/ui/scientific_figure_canvas.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/sensitivity_controls.py",
+      "target": "src/cervical_imu_lab/ui/sensitivity_controls.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_bindings.py",
+      "target": "src/cervical_imu_lab/ui/session_bindings.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_controller.py",
+      "target": "src/cervical_imu_lab/ui/session_controller.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_facts.py",
+      "target": "src/cervical_imu_lab/ui/session_facts.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_history_ui.py",
+      "target": "src/cervical_imu_lab/ui/session_history_ui.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_load_io.py",
+      "target": "src/cervical_imu_lab/ui/session_load_io.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_preferences.py",
+      "target": "src/cervical_imu_lab/ui/session_preferences.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_recovery_window.py",
+      "target": "src/cervical_imu_lab/ui/session_recovery_window.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_result_browser.py",
+      "target": "src/cervical_imu_lab/ui/session_result_browser.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_save_io.py",
+      "target": "src/cervical_imu_lab/ui/session_save_io.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_startup.py",
+      "target": "src/cervical_imu_lab/ui/session_startup.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_video.py",
+      "target": "src/cervical_imu_lab/ui/session_video.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/session_widget_state.py",
+      "target": "src/cervical_imu_lab/ui/session_widget_state.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/sessions_tab.py",
+      "target": "src/cervical_imu_lab/ui/sessions_tab.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/shared_video_controller.py",
+      "target": "src/cervical_imu_lab/ui/shared_video_controller.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/shared_video_views.py",
+      "target": "src/cervical_imu_lab/ui/shared_video_views.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/style.py",
+      "target": "src/cervical_imu_lab/ui/style.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/tab_load_progress.py",
+      "target": "src/cervical_imu_lab/ui/tab_load_progress.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/tabs.py",
+      "target": "src/cervical_imu_lab/ui/tabs.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/timing_sensitivity.py",
+      "target": "src/cervical_imu_lab/ui/timing_sensitivity.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/tracking_quality.py",
+      "target": "src/cervical_imu_lab/ui/tracking_quality.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/trial_multiselect.py",
+      "target": "src/cervical_imu_lab/ui/trial_multiselect.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/user_guide.py",
+      "target": "src/cervical_imu_lab/ui/user_guide.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/user_guide_content.py",
+      "target": "src/cervical_imu_lab/ui/user_guide_content.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/validation_panel.py",
+      "target": "src/cervical_imu_lab/ui/validation_panel.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_backend_controls.py",
+      "target": "src/cervical_imu_lab/ui/video_backend_controls.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_canvas.py",
+      "target": "src/cervical_imu_lab/ui/video_canvas.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_history_loading.py",
+      "target": "src/cervical_imu_lab/ui/video_history_loading.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_holder_uncertainty.py",
+      "target": "src/cervical_imu_lab/ui/video_holder_uncertainty.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_observation_status.py",
+      "target": "src/cervical_imu_lab/ui/video_observation_status.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_plausibility.py",
+      "target": "src/cervical_imu_lab/ui/video_plausibility.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_prediction_review.py",
+      "target": "src/cervical_imu_lab/ui/video_prediction_review.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_processing_log.py",
+      "target": "src/cervical_imu_lab/ui/video_processing_log.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_reference_edge.py",
+      "target": "src/cervical_imu_lab/ui/video_reference_edge.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_session_sources.py",
+      "target": "src/cervical_imu_lab/ui/video_session_sources.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_setup.py",
+      "target": "src/cervical_imu_lab/ui/video_setup.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_setup_collection.py",
+      "target": "src/cervical_imu_lab/ui/video_setup_collection.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_source_preparation.py",
+      "target": "src/cervical_imu_lab/ui/video_source_preparation.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_source_sessions.py",
+      "target": "src/cervical_imu_lab/ui/video_source_sessions.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_tracking_history.py",
+      "target": "src/cervical_imu_lab/ui/video_tracking_history.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_tracking_input.py",
+      "target": "src/cervical_imu_lab/ui/video_tracking_input.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_tracking_library.py",
+      "target": "src/cervical_imu_lab/ui/video_tracking_library.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_tracking_scope.py",
+      "target": "src/cervical_imu_lab/ui/video_tracking_scope.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/video_workbench.py",
+      "target": "src/cervical_imu_lab/ui/video_workbench.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/workbench.py",
+      "target": "src/cervical_imu_lab/ui/workbench.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/workflow_groups.py",
+      "target": "src/cervical_imu_lab/ui/workflow_groups.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/workspace_chrome.py",
+      "target": "src/cervical_imu_lab/ui/workspace_chrome.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/workspace_navigation.py",
+      "target": "src/cervical_imu_lab/ui/workspace_navigation.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/workspace_transaction.py",
+      "target": "src/cervical_imu_lab/ui/workspace_transaction.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/validation/__init__.py",
+      "target": "src/cervical_imu_lab/validation/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/validation/qc.py",
+      "target": "src/cervical_imu_lab/validation/qc.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/__init__.py",
+      "target": "src/cervical_imu_lab/video/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/ab_review.py",
+      "target": "src/cervical_imu_lab/video/ab_review.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/acceptance_criteria.py",
+      "target": "src/cervical_imu_lab/video/acceptance_criteria.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/annotation_campaign.py",
+      "target": "src/cervical_imu_lab/video/annotation_campaign.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/__init__.py",
+      "target": "src/cervical_imu_lab/video/backends/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/_spatialtracker_attention.py",
+      "target": "src/cervical_imu_lab/video/backends/_spatialtracker_attention.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/_spatialtracker_endpoint_probe.py",
+      "target": "src/cervical_imu_lab/video/backends/_spatialtracker_endpoint_probe.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/_spatialtracker_identity.py",
+      "target": "src/cervical_imu_lab/video/backends/_spatialtracker_identity.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/_spatialtracker_probe.py",
+      "target": "src/cervical_imu_lab/video/backends/_spatialtracker_probe.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/_spatialtracker_windows.py",
+      "target": "src/cervical_imu_lab/video/backends/_spatialtracker_windows.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/advanced_klt.py",
+      "target": "src/cervical_imu_lab/video/backends/advanced_klt.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/base.py",
+      "target": "src/cervical_imu_lab/video/backends/base.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/cotracker.py",
+      "target": "src/cervical_imu_lab/video/backends/cotracker.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/klt.py",
+      "target": "src/cervical_imu_lab/video/backends/klt.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/neural.py",
+      "target": "src/cervical_imu_lab/video/backends/neural.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/neural_lifecycle.py",
+      "target": "src/cervical_imu_lab/video/backends/neural_lifecycle.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/neural_protocol.py",
+      "target": "src/cervical_imu_lab/video/backends/neural_protocol.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/neural_worker.py",
+      "target": "src/cervical_imu_lab/video/backends/neural_worker.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/offline_multipass.py",
+      "target": "src/cervical_imu_lab/video/backends/offline_multipass.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/registry.py",
+      "target": "src/cervical_imu_lab/video/backends/registry.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/runtime_specs/spatialtrackerv2.json",
+      "target": "src/cervical_imu_lab/video/backends/runtime_specs/spatialtrackerv2.json"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/spatialtracker.py",
+      "target": "src/cervical_imu_lab/video/backends/spatialtracker.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/tapir.py",
+      "target": "src/cervical_imu_lab/video/backends/tapir.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/tapir_online.py",
+      "target": "src/cervical_imu_lab/video/backends/tapir_online.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/tapnext.py",
+      "target": "src/cervical_imu_lab/video/backends/tapnext.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/tapnext_cache.py",
+      "target": "src/cervical_imu_lab/video/backends/tapnext_cache.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/tapnext_corrections.py",
+      "target": "src/cervical_imu_lab/video/backends/tapnext_corrections.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/backends/tapnext_original.py",
+      "target": "src/cervical_imu_lab/video/backends/tapnext_original.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/combined_uncertainty.py",
+      "target": "src/cervical_imu_lab/video/combined_uncertainty.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/comparison.py",
+      "target": "src/cervical_imu_lab/video/comparison.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/draft_predictions.py",
+      "target": "src/cervical_imu_lab/video/draft_predictions.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/edge_detection.py",
+      "target": "src/cervical_imu_lab/video/edge_detection.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/geometry_assistance.py",
+      "target": "src/cervical_imu_lab/video/geometry_assistance.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/geometry_policy.py",
+      "target": "src/cervical_imu_lab/video/geometry_policy.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/geometry_validation.py",
+      "target": "src/cervical_imu_lab/video/geometry_validation.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/holder_profiles.py",
+      "target": "src/cervical_imu_lab/video/holder_profiles.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/io.py",
+      "target": "src/cervical_imu_lab/video/io.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/manual_validation.py",
+      "target": "src/cervical_imu_lab/video/manual_validation.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/measurement_dataset.py",
+      "target": "src/cervical_imu_lab/video/measurement_dataset.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/__init__.py",
+      "target": "src/cervical_imu_lab/video/model3d/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/alignment.py",
+      "target": "src/cervical_imu_lab/video/model3d/alignment.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/assets.py",
+      "target": "src/cervical_imu_lab/video/model3d/assets.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/calibrated.py",
+      "target": "src/cervical_imu_lab/video/model3d/calibrated.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/display.py",
+      "target": "src/cervical_imu_lab/video/model3d/display.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/grading.py",
+      "target": "src/cervical_imu_lab/video/model3d/grading.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/incremental.py",
+      "target": "src/cervical_imu_lab/video/model3d/incremental.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/multi_model.py",
+      "target": "src/cervical_imu_lab/video/model3d/multi_model.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/overlap.py",
+      "target": "src/cervical_imu_lab/video/model3d/overlap.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/persistence.py",
+      "target": "src/cervical_imu_lab/video/model3d/persistence.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/poses.py",
+      "target": "src/cervical_imu_lab/video/model3d/poses.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/model3d/workflow.py",
+      "target": "src/cervical_imu_lab/video/model3d/workflow.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/models.py",
+      "target": "src/cervical_imu_lab/video/models.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/neutral_cycles.py",
+      "target": "src/cervical_imu_lab/video/neutral_cycles.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/pending_review.py",
+      "target": "src/cervical_imu_lab/video/pending_review.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/persistence.py",
+      "target": "src/cervical_imu_lab/video/persistence.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/plausibility.py",
+      "target": "src/cervical_imu_lab/video/plausibility.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/prepared_tracking.py",
+      "target": "src/cervical_imu_lab/video/prepared_tracking.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/preprocessing.py",
+      "target": "src/cervical_imu_lab/video/preprocessing.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/processing_log.py",
+      "target": "src/cervical_imu_lab/video/processing_log.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/quality.py",
+      "target": "src/cervical_imu_lab/video/quality.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/revision_holder_uncertainty.py",
+      "target": "src/cervical_imu_lab/video/revision_holder_uncertainty.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/rigid_holder.py",
+      "target": "src/cervical_imu_lab/video/rigid_holder.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/run_binding.py",
+      "target": "src/cervical_imu_lab/video/run_binding.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/scale_estimation.py",
+      "target": "src/cervical_imu_lab/video/scale_estimation.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/selection.py",
+      "target": "src/cervical_imu_lab/video/selection.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/shared_comparison.py",
+      "target": "src/cervical_imu_lab/video/shared_comparison.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/shared_holder_uncertainty.py",
+      "target": "src/cervical_imu_lab/video/shared_holder_uncertainty.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/synchronization.py",
+      "target": "src/cervical_imu_lab/video/synchronization.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/synchronization_validation.py",
+      "target": "src/cervical_imu_lab/video/synchronization_validation.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/synthetic_matrix.py",
+      "target": "src/cervical_imu_lab/video/synthetic_matrix.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/synthetic_validation.py",
+      "target": "src/cervical_imu_lab/video/synthetic_validation.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/tapnext_diagnostic.py",
+      "target": "src/cervical_imu_lab/video/tapnext_diagnostic.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/tracking_execution.py",
+      "target": "src/cervical_imu_lab/video/tracking_execution.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/transforms.py",
+      "target": "src/cervical_imu_lab/video/transforms.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/trial_alignment.py",
+      "target": "src/cervical_imu_lab/video/trial_alignment.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/uncertainty.py",
+      "target": "src/cervical_imu_lab/video/uncertainty.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/validation_batch.py",
+      "target": "src/cervical_imu_lab/video/validation_batch.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/validation_evidence.py",
+      "target": "src/cervical_imu_lab/video/validation_evidence.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/video/validation_protocol.py",
+      "target": "src/cervical_imu_lab/video/validation_protocol.py"
+    },
+    {
+      "source": "tests/conftest.py",
+      "target": "tests/conftest.py"
+    },
+    {
+      "source": "tests/prepare_indexed_session_benchmark.py",
+      "target": "tests/prepare_indexed_session_benchmark.py"
+    },
+    {
+      "source": "tests/scientific_attempt_fixtures.py",
+      "target": "tests/scientific_attempt_fixtures.py"
+    },
+    {
+      "source": "tests/session_hydration_helpers.py",
+      "target": "tests/session_hydration_helpers.py"
+    },
+    {
+      "source": "tests/test_about_licenses.py",
+      "target": "tests/test_about_licenses.py"
+    },
+    {
+      "source": "tests/test_active_sidecar_scaling_benchmark.py",
+      "target": "tests/test_active_sidecar_scaling_benchmark.py"
+    },
+    {
+      "source": "tests/test_analysis_comparison_figures.py",
+      "target": "tests/test_analysis_comparison_figures.py"
+    },
+    {
+      "source": "tests/test_analysis_direction_warnings.py",
+      "target": "tests/test_analysis_direction_warnings.py"
+    },
+    {
+      "source": "tests/test_analysis_export_all.py",
+      "target": "tests/test_analysis_export_all.py"
+    },
+    {
+      "source": "tests/test_analysis_figure_cache.py",
+      "target": "tests/test_analysis_figure_cache.py"
+    },
+    {
+      "source": "tests/test_analysis_figure_numbering_startup.py",
+      "target": "tests/test_analysis_figure_numbering_startup.py"
+    },
+    {
+      "source": "tests/test_analysis_footer_presentation.py",
+      "target": "tests/test_analysis_footer_presentation.py"
+    },
+    {
+      "source": "tests/test_analysis_geometry.py",
+      "target": "tests/test_analysis_geometry.py"
+    },
+    {
+      "source": "tests/test_analysis_grid_blocks.py",
+      "target": "tests/test_analysis_grid_blocks.py"
+    },
+    {
+      "source": "tests/test_analysis_history.py",
+      "target": "tests/test_analysis_history.py"
+    },
+    {
+      "source": "tests/test_analysis_iqr_legends.py",
+      "target": "tests/test_analysis_iqr_legends.py"
+    },
+    {
+      "source": "tests/test_analysis_plot_controls.py",
+      "target": "tests/test_analysis_plot_controls.py"
+    },
+    {
+      "source": "tests/test_analysis_pregeneration.py",
+      "target": "tests/test_analysis_pregeneration.py"
+    },
+    {
+      "source": "tests/test_analysis_preview_performance.py",
+      "target": "tests/test_analysis_preview_performance.py"
+    },
+    {
+      "source": "tests/test_analysis_repeatability_gap.py",
+      "target": "tests/test_analysis_repeatability_gap.py"
+    },
+    {
+      "source": "tests/test_analysis_repeatability_video.py",
+      "target": "tests/test_analysis_repeatability_video.py"
+    },
+    {
+      "source": "tests/test_analysis_retained_postures.py",
+      "target": "tests/test_analysis_retained_postures.py"
+    },
+    {
+      "source": "tests/test_analysis_reviewed_direction_layout.py",
+      "target": "tests/test_analysis_reviewed_direction_layout.py"
+    },
+    {
+      "source": "tests/test_analysis_selection.py",
+      "target": "tests/test_analysis_selection.py"
+    },
+    {
+      "source": "tests/test_analysis_session_views.py",
+      "target": "tests/test_analysis_session_views.py"
+    },
+    {
+      "source": "tests/test_analysis_style3.py",
+      "target": "tests/test_analysis_style3.py"
+    },
+    {
+      "source": "tests/test_analysis_styles.py",
+      "target": "tests/test_analysis_styles.py"
+    },
+    {
+      "source": "tests/test_analysis_supplementary.py",
+      "target": "tests/test_analysis_supplementary.py"
+    },
+    {
+      "source": "tests/test_analysis_unified_style.py",
+      "target": "tests/test_analysis_unified_style.py"
+    },
+    {
+      "source": "tests/test_analysis_workspace.py",
+      "target": "tests/test_analysis_workspace.py"
+    },
+    {
+      "source": "tests/test_apache_feasibility_audit.py",
+      "target": "tests/test_apache_feasibility_audit.py"
+    },
+    {
+      "source": "tests/test_apache_release_policy.py",
+      "target": "tests/test_apache_release_policy.py"
+    },
+    {
+      "source": "tests/test_application_version.py",
+      "target": "tests/test_application_version.py"
+    },
+    {
+      "source": "tests/test_article_export.py",
+      "target": "tests/test_article_export.py"
+    },
+    {
+      "source": "tests/test_build_module_audit.py",
+      "target": "tests/test_build_module_audit.py"
+    },
+    {
+      "source": "tests/test_c2_percentage_display.py",
+      "target": "tests/test_c2_percentage_display.py"
+    },
+    {
+      "source": "tests/test_c3_numeric_labels.py",
+      "target": "tests/test_c3_numeric_labels.py"
+    },
+    {
+      "source": "tests/test_cad_sensor_centre.py",
+      "target": "tests/test_cad_sensor_centre.py"
+    },
+    {
+      "source": "tests/test_calibration_input_inspection.py",
+      "target": "tests/test_calibration_input_inspection.py"
+    },
+    {
+      "source": "tests/test_calibration_loading_dispatch.py",
+      "target": "tests/test_calibration_loading_dispatch.py"
+    },
+    {
+      "source": "tests/test_calibration_review.py",
+      "target": "tests/test_calibration_review.py"
+    },
+    {
+      "source": "tests/test_calibration_thresholds.py",
+      "target": "tests/test_calibration_thresholds.py"
+    },
+    {
+      "source": "tests/test_collapse_state.py",
+      "target": "tests/test_collapse_state.py"
+    },
+    {
+      "source": "tests/test_committed_calibration_acceptance.py",
+      "target": "tests/test_committed_calibration_acceptance.py"
+    },
+    {
+      "source": "tests/test_common_video_reference.py",
+      "target": "tests/test_common_video_reference.py"
+    },
+    {
+      "source": "tests/test_comparison_cooperative_contract.py",
+      "target": "tests/test_comparison_cooperative_contract.py"
+    },
+    {
+      "source": "tests/test_comparison_execution_registry.py",
+      "target": "tests/test_comparison_execution_registry.py"
+    },
+    {
+      "source": "tests/test_completed_run_catalogue.py",
+      "target": "tests/test_completed_run_catalogue.py"
+    },
+    {
+      "source": "tests/test_consolidated_session_facts.py",
+      "target": "tests/test_consolidated_session_facts.py"
+    },
+    {
+      "source": "tests/test_consolidated_session_roundtrip.py",
+      "target": "tests/test_consolidated_session_roundtrip.py"
+    },
+    {
+      "source": "tests/test_consolidated_workflow.py",
+      "target": "tests/test_consolidated_workflow.py"
+    },
+    {
+      "source": "tests/test_contour_diagnostics.py",
+      "target": "tests/test_contour_diagnostics.py"
+    },
+    {
+      "source": "tests/test_cooperative_canonical_json.py",
+      "target": "tests/test_cooperative_canonical_json.py"
+    },
+    {
+      "source": "tests/test_coordinate_frames.py",
+      "target": "tests/test_coordinate_frames.py"
+    },
+    {
+      "source": "tests/test_core_corpus.py",
+      "target": "tests/test_core_corpus.py"
+    },
+    {
+      "source": "tests/test_core_curve.py",
+      "target": "tests/test_core_curve.py"
+    },
+    {
+      "source": "tests/test_core_io.py",
+      "target": "tests/test_core_io.py"
+    },
+    {
+      "source": "tests/test_core_orientation.py",
+      "target": "tests/test_core_orientation.py"
+    },
+    {
+      "source": "tests/test_core_statistics_persistence.py",
+      "target": "tests/test_core_statistics_persistence.py"
+    },
+    {
+      "source": "tests/test_corpus_comparison_manifest_binding.py",
+      "target": "tests/test_corpus_comparison_manifest_binding.py"
+    },
+    {
+      "source": "tests/test_corpus_comparison_phase_grid.py",
+      "target": "tests/test_corpus_comparison_phase_grid.py"
+    },
+    {
+      "source": "tests/test_corpus_manifest.py",
+      "target": "tests/test_corpus_manifest.py"
+    },
+    {
+      "source": "tests/test_corpus_scientific_boundaries.py",
+      "target": "tests/test_corpus_scientific_boundaries.py"
+    },
+    {
+      "source": "tests/test_data_controls.py",
+      "target": "tests/test_data_controls.py"
+    },
+    {
+      "source": "tests/test_data_qc_workspace.py",
+      "target": "tests/test_data_qc_workspace.py"
+    },
+    {
+      "source": "tests/test_deferred_workflow_facts.py",
+      "target": "tests/test_deferred_workflow_facts.py"
+    },
+    {
+      "source": "tests/test_deferred_workspace.py",
+      "target": "tests/test_deferred_workspace.py"
+    },
+    {
+      "source": "tests/test_direction_sign_correction.py",
+      "target": "tests/test_direction_sign_correction.py"
+    },
+    {
+      "source": "tests/test_effective_geometry_policy.py",
+      "target": "tests/test_effective_geometry_policy.py"
+    },
+    {
+      "source": "tests/test_embedded_notice_supplement.py",
+      "target": "tests/test_embedded_notice_supplement.py"
+    },
+    {
+      "source": "tests/test_endpoint_statistics.py",
+      "target": "tests/test_endpoint_statistics.py"
+    },
+    {
+      "source": "tests/test_estimator_analysis_video.py",
+      "target": "tests/test_estimator_analysis_video.py"
+    },
+    {
+      "source": "tests/test_estimator_branch_contract.py",
+      "target": "tests/test_estimator_branch_contract.py"
+    },
+    {
+      "source": "tests/test_estimator_cold_workbench.py",
+      "target": "tests/test_estimator_cold_workbench.py"
+    },
+    {
+      "source": "tests/test_experimental_constrained_inertial.py",
+      "target": "tests/test_experimental_constrained_inertial.py"
+    },
+    {
+      "source": "tests/test_experimental_inertial.py",
+      "target": "tests/test_experimental_inertial.py"
+    },
+    {
+      "source": "tests/test_experimental_linkage.py",
+      "target": "tests/test_experimental_linkage.py"
+    },
+    {
+      "source": "tests/test_experimental_retirement.py",
+      "target": "tests/test_experimental_retirement.py"
+    },
+    {
+      "source": "tests/test_experimental_sliding.py",
+      "target": "tests/test_experimental_sliding.py"
+    },
+    {
+      "source": "tests/test_fast_saved_history.py",
+      "target": "tests/test_fast_saved_history.py"
+    },
+    {
+      "source": "tests/test_fast_session_contract.py",
+      "target": "tests/test_fast_session_contract.py"
+    },
+    {
+      "source": "tests/test_figure_header_layout.py",
+      "target": "tests/test_figure_header_layout.py"
+    },
+    {
+      "source": "tests/test_figure_typography.py",
+      "target": "tests/test_figure_typography.py"
+    },
+    {
+      "source": "tests/test_file_menu_scope.py",
+      "target": "tests/test_file_menu_scope.py"
+    },
+    {
+      "source": "tests/test_generated_export_receipts.py",
+      "target": "tests/test_generated_export_receipts.py"
+    },
+    {
+      "source": "tests/test_guard_buffer_prototype.py",
+      "target": "tests/test_guard_buffer_prototype.py"
+    },
+    {
+      "source": "tests/test_guard_hash.py",
+      "target": "tests/test_guard_hash.py"
+    },
+    {
+      "source": "tests/test_guard_sequences.py",
+      "target": "tests/test_guard_sequences.py"
+    },
+    {
+      "source": "tests/test_gui_garbage_collector.py",
+      "target": "tests/test_gui_garbage_collector.py"
+    },
+    {
+      "source": "tests/test_immutable_result.py",
+      "target": "tests/test_immutable_result.py"
+    },
+    {
+      "source": "tests/test_imu_comparison_dropdowns.py",
+      "target": "tests/test_imu_comparison_dropdowns.py"
+    },
+    {
+      "source": "tests/test_imu_comparison_figures.py",
+      "target": "tests/test_imu_comparison_figures.py"
+    },
+    {
+      "source": "tests/test_imu_comparison_panel_visibility.py",
+      "target": "tests/test_imu_comparison_panel_visibility.py"
+    },
+    {
+      "source": "tests/test_imu_comparison_runner_bundle.py",
+      "target": "tests/test_imu_comparison_runner_bundle.py"
+    },
+    {
+      "source": "tests/test_imu_comparison_specs.py",
+      "target": "tests/test_imu_comparison_specs.py"
+    },
+    {
+      "source": "tests/test_imu_comparison_workspace.py",
+      "target": "tests/test_imu_comparison_workspace.py"
+    },
+    {
+      "source": "tests/test_interface_scale.py",
+      "target": "tests/test_interface_scale.py"
+    },
+    {
+      "source": "tests/test_loading_diagnostics.py",
+      "target": "tests/test_loading_diagnostics.py"
+    },
+    {
+      "source": "tests/test_loading_figure_canvas.py",
+      "target": "tests/test_loading_figure_canvas.py"
+    },
+    {
+      "source": "tests/test_loading_interaction_acceptance.py",
+      "target": "tests/test_loading_interaction_acceptance.py"
+    },
+    {
+      "source": "tests/test_loading_summary.py",
+      "target": "tests/test_loading_summary.py"
+    },
+    {
+      "source": "tests/test_manifest_video_encoding.py",
+      "target": "tests/test_manifest_video_encoding.py"
+    },
+    {
+      "source": "tests/test_menu_session_visibility.py",
+      "target": "tests/test_menu_session_visibility.py"
+    },
+    {
+      "source": "tests/test_methods_batch_execution.py",
+      "target": "tests/test_methods_batch_execution.py"
+    },
+    {
+      "source": "tests/test_methods_compact_persistence.py",
+      "target": "tests/test_methods_compact_persistence.py"
+    },
+    {
+      "source": "tests/test_methods_direct_figure_export.py",
+      "target": "tests/test_methods_direct_figure_export.py"
+    },
+    {
+      "source": "tests/test_methods_editable_grid.py",
+      "target": "tests/test_methods_editable_grid.py"
+    },
+    {
+      "source": "tests/test_methods_execution_performance.py",
+      "target": "tests/test_methods_execution_performance.py"
+    },
+    {
+      "source": "tests/test_methods_guided_setup.py",
+      "target": "tests/test_methods_guided_setup.py"
+    },
+    {
+      "source": "tests/test_methods_legacy_draft.py",
+      "target": "tests/test_methods_legacy_draft.py"
+    },
+    {
+      "source": "tests/test_methods_legacy_review.py",
+      "target": "tests/test_methods_legacy_review.py"
+    },
+    {
+      "source": "tests/test_methods_parent_run.py",
+      "target": "tests/test_methods_parent_run.py"
+    },
+    {
+      "source": "tests/test_methods_publication_consolidation.py",
+      "target": "tests/test_methods_publication_consolidation.py"
+    },
+    {
+      "source": "tests/test_methods_redesign_acceptance_evidence.py",
+      "target": "tests/test_methods_redesign_acceptance_evidence.py"
+    },
+    {
+      "source": "tests/test_methods_redesign_acceptance_persistence.py",
+      "target": "tests/test_methods_redesign_acceptance_persistence.py"
+    },
+    {
+      "source": "tests/test_methods_redesign_acceptance_result_isolation.py",
+      "target": "tests/test_methods_redesign_acceptance_result_isolation.py"
+    },
+    {
+      "source": "tests/test_methods_redesign_acceptance_trials.py",
+      "target": "tests/test_methods_redesign_acceptance_trials.py"
+    },
+    {
+      "source": "tests/test_methods_redesign_acceptance_workbench.py",
+      "target": "tests/test_methods_redesign_acceptance_workbench.py"
+    },
+    {
+      "source": "tests/test_methods_redesign_critical_evidence.py",
+      "target": "tests/test_methods_redesign_critical_evidence.py"
+    },
+    {
+      "source": "tests/test_methods_redesign_critical_history.py",
+      "target": "tests/test_methods_redesign_critical_history.py"
+    },
+    {
+      "source": "tests/test_methods_redesign_critical_sources.py",
+      "target": "tests/test_methods_redesign_critical_sources.py"
+    },
+    {
+      "source": "tests/test_methods_run_details_cleanup.py",
+      "target": "tests/test_methods_run_details_cleanup.py"
+    },
+    {
+      "source": "tests/test_methods_sensitivity_cleanup.py",
+      "target": "tests/test_methods_sensitivity_cleanup.py"
+    },
+    {
+      "source": "tests/test_methods_shared_settings_revision.py",
+      "target": "tests/test_methods_shared_settings_revision.py"
+    },
+    {
+      "source": "tests/test_methods_shared_video_reference.py",
+      "target": "tests/test_methods_shared_video_reference.py"
+    },
+    {
+      "source": "tests/test_methods_study.py",
+      "target": "tests/test_methods_study.py"
+    },
+    {
+      "source": "tests/test_methods_trial_configuration_plot.py",
+      "target": "tests/test_methods_trial_configuration_plot.py"
+    },
+    {
+      "source": "tests/test_methods_video_preparation.py",
+      "target": "tests/test_methods_video_preparation.py"
+    },
+    {
+      "source": "tests/test_mixed_geometry_sources.py",
+      "target": "tests/test_mixed_geometry_sources.py"
+    },
+    {
+      "source": "tests/test_model3d_alignment_integration.py",
+      "target": "tests/test_model3d_alignment_integration.py"
+    },
+    {
+      "source": "tests/test_model3d_alignment_panel.py",
+      "target": "tests/test_model3d_alignment_panel.py"
+    },
+    {
+      "source": "tests/test_model3d_bundle_limits.py",
+      "target": "tests/test_model3d_bundle_limits.py"
+    },
+    {
+      "source": "tests/test_model3d_camera_controls.py",
+      "target": "tests/test_model3d_camera_controls.py"
+    },
+    {
+      "source": "tests/test_model3d_incremental.py",
+      "target": "tests/test_model3d_incremental.py"
+    },
+    {
+      "source": "tests/test_model3d_interference_scale.py",
+      "target": "tests/test_model3d_interference_scale.py"
+    },
+    {
+      "source": "tests/test_model3d_model_library.py",
+      "target": "tests/test_model3d_model_library.py"
+    },
+    {
+      "source": "tests/test_model3d_multi_model.py",
+      "target": "tests/test_model3d_multi_model.py"
+    },
+    {
+      "source": "tests/test_model3d_overlap_panel.py",
+      "target": "tests/test_model3d_overlap_panel.py"
+    },
+    {
+      "source": "tests/test_model3d_planar_alignment.py",
+      "target": "tests/test_model3d_planar_alignment.py"
+    },
+    {
+      "source": "tests/test_model3d_publication.py",
+      "target": "tests/test_model3d_publication.py"
+    },
+    {
+      "source": "tests/test_model3d_revision_binding.py",
+      "target": "tests/test_model3d_revision_binding.py"
+    },
+    {
+      "source": "tests/test_model3d_selector_identity.py",
+      "target": "tests/test_model3d_selector_identity.py"
+    },
+    {
+      "source": "tests/test_model3d_shared_review.py",
+      "target": "tests/test_model3d_shared_review.py"
+    },
+    {
+      "source": "tests/test_model3d_sources.py",
+      "target": "tests/test_model3d_sources.py"
+    },
+    {
+      "source": "tests/test_model3d_viewer.py",
+      "target": "tests/test_model3d_viewer.py"
+    },
+    {
+      "source": "tests/test_model3d_workspace.py",
+      "target": "tests/test_model3d_workspace.py"
+    },
+    {
+      "source": "tests/test_navigation_chrome_persistence.py",
+      "target": "tests/test_navigation_chrome_persistence.py"
+    },
+    {
+      "source": "tests/test_neural_boundary_audit.py",
+      "target": "tests/test_neural_boundary_audit.py"
+    },
+    {
+      "source": "tests/test_neural_public_release.py",
+      "target": "tests/test_neural_public_release.py"
+    },
+    {
+      "source": "tests/test_neural_source_evidence.py",
+      "target": "tests/test_neural_source_evidence.py"
+    },
+    {
+      "source": "tests/test_non_neural_license_review.py",
+      "target": "tests/test_non_neural_license_review.py"
+    },
+    {
+      "source": "tests/test_packaged_paths.py",
+      "target": "tests/test_packaged_paths.py"
+    },
+    {
+      "source": "tests/test_paired_video_boxplots.py",
+      "target": "tests/test_paired_video_boxplots.py"
+    },
+    {
+      "source": "tests/test_paired_video_review.py",
+      "target": "tests/test_paired_video_review.py"
+    },
+    {
+      "source": "tests/test_prepare_indexed_session_benchmark.py",
+      "target": "tests/test_prepare_indexed_session_benchmark.py"
+    },
+    {
+      "source": "tests/test_processing_calibration_scope.py",
+      "target": "tests/test_processing_calibration_scope.py"
+    },
+    {
+      "source": "tests/test_processing_estimator_integration.py",
+      "target": "tests/test_processing_estimator_integration.py"
+    },
+    {
+      "source": "tests/test_processing_frozen_analysis_video.py",
+      "target": "tests/test_processing_frozen_analysis_video.py"
+    },
+    {
+      "source": "tests/test_processing_geometry.py",
+      "target": "tests/test_processing_geometry.py"
+    },
+    {
+      "source": "tests/test_processing_overlay_responsiveness.py",
+      "target": "tests/test_processing_overlay_responsiveness.py"
+    },
+    {
+      "source": "tests/test_processing_presentation.py",
+      "target": "tests/test_processing_presentation.py"
+    },
+    {
+      "source": "tests/test_processing_session_files.py",
+      "target": "tests/test_processing_session_files.py"
+    },
+    {
+      "source": "tests/test_processing_setup_revision.py",
+      "target": "tests/test_processing_setup_revision.py"
+    },
+    {
+      "source": "tests/test_processing_tracking_labels.py",
+      "target": "tests/test_processing_tracking_labels.py"
+    },
+    {
+      "source": "tests/test_processing_trial_selection.py",
+      "target": "tests/test_processing_trial_selection.py"
+    },
+    {
+      "source": "tests/test_processing_ui_cleanup.py",
+      "target": "tests/test_processing_ui_cleanup.py"
+    },
+    {
+      "source": "tests/test_processing_video_segments.py",
+      "target": "tests/test_processing_video_segments.py"
+    },
+    {
+      "source": "tests/test_public_source_export.py",
+      "target": "tests/test_public_source_export.py"
+    },
+    {
+      "source": "tests/test_publications2_core.py",
+      "target": "tests/test_publications2_core.py"
+    },
+    {
+      "source": "tests/test_qt_sdk_review.py",
+      "target": "tests/test_qt_sdk_review.py"
+    },
+    {
+      "source": "tests/test_real_adapter_integration.py",
+      "target": "tests/test_real_adapter_integration.py"
+    },
+    {
+      "source": "tests/test_release_audit_tools.py",
+      "target": "tests/test_release_audit_tools.py"
+    },
+    {
+      "source": "tests/test_release_diagnostics.py",
+      "target": "tests/test_release_diagnostics.py"
+    },
+    {
+      "source": "tests/test_release_source_staging.py",
+      "target": "tests/test_release_source_staging.py"
+    },
+    {
+      "source": "tests/test_restore_benchmark_exploration.py",
+      "target": "tests/test_restore_benchmark_exploration.py"
+    },
+    {
+      "source": "tests/test_restored_main_run_selection.py",
+      "target": "tests/test_restored_main_run_selection.py"
+    },
+    {
+      "source": "tests/test_retired_feature_boundaries.py",
+      "target": "tests/test_retired_feature_boundaries.py"
+    },
+    {
+      "source": "tests/test_retired_session_compatibility.py",
+      "target": "tests/test_retired_session_compatibility.py"
+    },
+    {
+      "source": "tests/test_retracked_geometry_handoff.py",
+      "target": "tests/test_retracked_geometry_handoff.py"
+    },
+    {
+      "source": "tests/test_review_chrome_followup.py",
+      "target": "tests/test_review_chrome_followup.py"
+    },
+    {
+      "source": "tests/test_revision_holder_uncertainty.py",
+      "target": "tests/test_revision_holder_uncertainty.py"
+    },
+    {
+      "source": "tests/test_run_result_bundle.py",
+      "target": "tests/test_run_result_bundle.py"
+    },
+    {
+      "source": "tests/test_runs_methods_consolidation.py",
+      "target": "tests/test_runs_methods_consolidation.py"
+    },
+    {
+      "source": "tests/test_scientific_array_contract.py",
+      "target": "tests/test_scientific_array_contract.py"
+    },
+    {
+      "source": "tests/test_scientific_identity_compatibility.py",
+      "target": "tests/test_scientific_identity_compatibility.py"
+    },
+    {
+      "source": "tests/test_segment_geometry_fallback.py",
+      "target": "tests/test_segment_geometry_fallback.py"
+    },
+    {
+      "source": "tests/test_sensitivity_count_titles.py",
+      "target": "tests/test_sensitivity_count_titles.py"
+    },
+    {
+      "source": "tests/test_sensitivity_summary.py",
+      "target": "tests/test_sensitivity_summary.py"
+    },
+    {
+      "source": "tests/test_sensitivity_views.py",
+      "target": "tests/test_sensitivity_views.py"
+    },
+    {
+      "source": "tests/test_session_bindings.py",
+      "target": "tests/test_session_bindings.py"
+    },
+    {
+      "source": "tests/test_session_controller.py",
+      "target": "tests/test_session_controller.py"
+    },
+    {
+      "source": "tests/test_session_controller_review.py",
+      "target": "tests/test_session_controller_review.py"
+    },
+    {
+      "source": "tests/test_session_export_routes.py",
+      "target": "tests/test_session_export_routes.py"
+    },
+    {
+      "source": "tests/test_session_facts.py",
+      "target": "tests/test_session_facts.py"
+    },
+    {
+      "source": "tests/test_session_history.py",
+      "target": "tests/test_session_history.py"
+    },
+    {
+      "source": "tests/test_session_history_integration.py",
+      "target": "tests/test_session_history_integration.py"
+    },
+    {
+      "source": "tests/test_session_history_memory.py",
+      "target": "tests/test_session_history_memory.py"
+    },
+    {
+      "source": "tests/test_session_history_ui.py",
+      "target": "tests/test_session_history_ui.py"
+    },
+    {
+      "source": "tests/test_session_install_failure.py",
+      "target": "tests/test_session_install_failure.py"
+    },
+    {
+      "source": "tests/test_session_launcher.py",
+      "target": "tests/test_session_launcher.py"
+    },
+    {
+      "source": "tests/test_session_library_folder.py",
+      "target": "tests/test_session_library_folder.py"
+    },
+    {
+      "source": "tests/test_session_load_io.py",
+      "target": "tests/test_session_load_io.py"
+    },
+    {
+      "source": "tests/test_session_loading_acceptance.py",
+      "target": "tests/test_session_loading_acceptance.py"
+    },
+    {
+      "source": "tests/test_session_recovery_window.py",
+      "target": "tests/test_session_recovery_window.py"
+    },
+    {
+      "source": "tests/test_session_result_browser.py",
+      "target": "tests/test_session_result_browser.py"
+    },
+    {
+      "source": "tests/test_session_save_responsiveness.py",
+      "target": "tests/test_session_save_responsiveness.py"
+    },
+    {
+      "source": "tests/test_session_scope_polish.py",
+      "target": "tests/test_session_scope_polish.py"
+    },
+    {
+      "source": "tests/test_session_store.py",
+      "target": "tests/test_session_store.py"
+    },
+    {
+      "source": "tests/test_session_verification.py",
+      "target": "tests/test_session_verification.py"
+    },
+    {
+      "source": "tests/test_session_video.py",
+      "target": "tests/test_session_video.py"
+    },
+    {
+      "source": "tests/test_session_widget_state.py",
+      "target": "tests/test_session_widget_state.py"
+    },
+    {
+      "source": "tests/test_session_workflow.py",
+      "target": "tests/test_session_workflow.py"
+    },
+    {
+      "source": "tests/test_sessions_overview_layout.py",
+      "target": "tests/test_sessions_overview_layout.py"
+    },
+    {
+      "source": "tests/test_sessions_tab.py",
+      "target": "tests/test_sessions_tab.py"
+    },
+    {
+      "source": "tests/test_shape_diagnostics.py",
+      "target": "tests/test_shape_diagnostics.py"
+    },
+    {
+      "source": "tests/test_shape_diagnostics_retirement.py",
+      "target": "tests/test_shape_diagnostics_retirement.py"
+    },
+    {
+      "source": "tests/test_shared_artwork_cache.py",
+      "target": "tests/test_shared_artwork_cache.py"
+    },
+    {
+      "source": "tests/test_shared_holder_uncertainty.py",
+      "target": "tests/test_shared_holder_uncertainty.py"
+    },
+    {
+      "source": "tests/test_shared_measurements_bundle.py",
+      "target": "tests/test_shared_measurements_bundle.py"
+    },
+    {
+      "source": "tests/test_shared_trial_video_alignment.py",
+      "target": "tests/test_shared_trial_video_alignment.py"
+    },
+    {
+      "source": "tests/test_shared_video_core_integration.py",
+      "target": "tests/test_shared_video_core_integration.py"
+    },
+    {
+      "source": "tests/test_shared_video_measurement_invariants.py",
+      "target": "tests/test_shared_video_measurement_invariants.py"
+    },
+    {
+      "source": "tests/test_shared_video_prepared_restore.py",
+      "target": "tests/test_shared_video_prepared_restore.py"
+    },
+    {
+      "source": "tests/test_shared_video_publication_notifications.py",
+      "target": "tests/test_shared_video_publication_notifications.py"
+    },
+    {
+      "source": "tests/test_shared_video_restore_copy.py",
+      "target": "tests/test_shared_video_restore_copy.py"
+    },
+    {
+      "source": "tests/test_shared_video_view_clarity.py",
+      "target": "tests/test_shared_video_view_clarity.py"
+    },
+    {
+      "source": "tests/test_shared_video_workbench_integration.py",
+      "target": "tests/test_shared_video_workbench_integration.py"
+    },
+    {
+      "source": "tests/test_stage14_publication.py",
+      "target": "tests/test_stage14_publication.py"
+    },
+    {
+      "source": "tests/test_startup_layout.py",
+      "target": "tests/test_startup_layout.py"
+    },
+    {
+      "source": "tests/test_tab_consolidation_acceptance.py",
+      "target": "tests/test_tab_consolidation_acceptance.py"
+    },
+    {
+      "source": "tests/test_tab_consolidation_final_audit.py",
+      "target": "tests/test_tab_consolidation_final_audit.py"
+    },
+    {
+      "source": "tests/test_tab_consolidation_legacy_review.py",
+      "target": "tests/test_tab_consolidation_legacy_review.py"
+    },
+    {
+      "source": "tests/test_tab_consolidation_review.py",
+      "target": "tests/test_tab_consolidation_review.py"
+    },
+    {
+      "source": "tests/test_tab_load_progress.py",
+      "target": "tests/test_tab_load_progress.py"
+    },
+    {
+      "source": "tests/test_third_party_licensing.py",
+      "target": "tests/test_third_party_licensing.py"
+    },
+    {
+      "source": "tests/test_timing_sensitivity.py",
+      "target": "tests/test_timing_sensitivity.py"
+    },
+    {
+      "source": "tests/test_tracking_bundle.py",
+      "target": "tests/test_tracking_bundle.py"
+    },
+    {
+      "source": "tests/test_tracking_bundle_compact.py",
+      "target": "tests/test_tracking_bundle_compact.py"
+    },
+    {
+      "source": "tests/test_tracking_bundle_diagnostics.py",
+      "target": "tests/test_tracking_bundle_diagnostics.py"
+    },
+    {
+      "source": "tests/test_tracking_bundle_large_sequences.py",
+      "target": "tests/test_tracking_bundle_large_sequences.py"
+    },
+    {
+      "source": "tests/test_tracking_library.py",
+      "target": "tests/test_tracking_library.py"
+    },
+    {
+      "source": "tests/test_tracking_quality_view.py",
+      "target": "tests/test_tracking_quality_view.py"
+    },
+    {
+      "source": "tests/test_ui_followup_cleanup.py",
+      "target": "tests/test_ui_followup_cleanup.py"
+    },
+    {
+      "source": "tests/test_ui_presentation_polish.py",
+      "target": "tests/test_ui_presentation_polish.py"
+    },
+    {
+      "source": "tests/test_ui_services.py",
+      "target": "tests/test_ui_services.py"
+    },
+    {
+      "source": "tests/test_ui_validation_panel.py",
+      "target": "tests/test_ui_validation_panel.py"
+    },
+    {
+      "source": "tests/test_ui_workbench.py",
+      "target": "tests/test_ui_workbench.py"
+    },
+    {
+      "source": "tests/test_user_guide.py",
+      "target": "tests/test_user_guide.py"
+    },
+    {
+      "source": "tests/test_verified_files.py",
+      "target": "tests/test_verified_files.py"
+    },
+    {
+      "source": "tests/test_video_ab_review.py",
+      "target": "tests/test_video_ab_review.py"
+    },
+    {
+      "source": "tests/test_video_acceptance_criteria.py",
+      "target": "tests/test_video_acceptance_criteria.py"
+    },
+    {
+      "source": "tests/test_video_advanced_klt.py",
+      "target": "tests/test_video_advanced_klt.py"
+    },
+    {
+      "source": "tests/test_video_auto_alignment.py",
+      "target": "tests/test_video_auto_alignment.py"
+    },
+    {
+      "source": "tests/test_video_campaign_evidence_integration.py",
+      "target": "tests/test_video_campaign_evidence_integration.py"
+    },
+    {
+      "source": "tests/test_video_combined_uncertainty.py",
+      "target": "tests/test_video_combined_uncertainty.py"
+    },
+    {
+      "source": "tests/test_video_draft_predictions.py",
+      "target": "tests/test_video_draft_predictions.py"
+    },
+    {
+      "source": "tests/test_video_draft_review_ui.py",
+      "target": "tests/test_video_draft_review_ui.py"
+    },
+    {
+      "source": "tests/test_video_geometry_assistance.py",
+      "target": "tests/test_video_geometry_assistance.py"
+    },
+    {
+      "source": "tests/test_video_geometry_integration.py",
+      "target": "tests/test_video_geometry_integration.py"
+    },
+    {
+      "source": "tests/test_video_geometry_validation.py",
+      "target": "tests/test_video_geometry_validation.py"
+    },
+    {
+      "source": "tests/test_video_geometry_waiver_evidence.py",
+      "target": "tests/test_video_geometry_waiver_evidence.py"
+    },
+    {
+      "source": "tests/test_video_history.py",
+      "target": "tests/test_video_history.py"
+    },
+    {
+      "source": "tests/test_video_history_labels.py",
+      "target": "tests/test_video_history_labels.py"
+    },
+    {
+      "source": "tests/test_video_imu_binding_timing.py",
+      "target": "tests/test_video_imu_binding_timing.py"
+    },
+    {
+      "source": "tests/test_video_io_sync_comparison.py",
+      "target": "tests/test_video_io_sync_comparison.py"
+    },
+    {
+      "source": "tests/test_video_k5_k6_capstone_exports.py",
+      "target": "tests/test_video_k5_k6_capstone_exports.py"
+    },
+    {
+      "source": "tests/test_video_klt.py",
+      "target": "tests/test_video_klt.py"
+    },
+    {
+      "source": "tests/test_video_local_tangent_icc.py",
+      "target": "tests/test_video_local_tangent_icc.py"
+    },
+    {
+      "source": "tests/test_video_manual_validation.py",
+      "target": "tests/test_video_manual_validation.py"
+    },
+    {
+      "source": "tests/test_video_model3d_sidecar.py",
+      "target": "tests/test_video_model3d_sidecar.py"
+    },
+    {
+      "source": "tests/test_video_neural_acceptance.py",
+      "target": "tests/test_video_neural_acceptance.py"
+    },
+    {
+      "source": "tests/test_video_neural_backends.py",
+      "target": "tests/test_video_neural_backends.py"
+    },
+    {
+      "source": "tests/test_video_neural_frozen_runtime.py",
+      "target": "tests/test_video_neural_frozen_runtime.py"
+    },
+    {
+      "source": "tests/test_video_neural_lifecycle.py",
+      "target": "tests/test_video_neural_lifecycle.py"
+    },
+    {
+      "source": "tests/test_video_neural_resolution_protocol.py",
+      "target": "tests/test_video_neural_resolution_protocol.py"
+    },
+    {
+      "source": "tests/test_video_neutral_cycles.py",
+      "target": "tests/test_video_neutral_cycles.py"
+    },
+    {
+      "source": "tests/test_video_observation_status.py",
+      "target": "tests/test_video_observation_status.py"
+    },
+    {
+      "source": "tests/test_video_offline_multipass.py",
+      "target": "tests/test_video_offline_multipass.py"
+    },
+    {
+      "source": "tests/test_video_plausibility.py",
+      "target": "tests/test_video_plausibility.py"
+    },
+    {
+      "source": "tests/test_video_plausibility_ui.py",
+      "target": "tests/test_video_plausibility_ui.py"
+    },
+    {
+      "source": "tests/test_video_prepared_tracking.py",
+      "target": "tests/test_video_prepared_tracking.py"
+    },
+    {
+      "source": "tests/test_video_processing_handoff.py",
+      "target": "tests/test_video_processing_handoff.py"
+    },
+    {
+      "source": "tests/test_video_processing_log.py",
+      "target": "tests/test_video_processing_log.py"
+    },
+    {
+      "source": "tests/test_video_quality_source.py",
+      "target": "tests/test_video_quality_source.py"
+    },
+    {
+      "source": "tests/test_video_restore_initialization.py",
+      "target": "tests/test_video_restore_initialization.py"
+    },
+    {
+      "source": "tests/test_video_retrack_click_diagnostic.py",
+      "target": "tests/test_video_retrack_click_diagnostic.py"
+    },
+    {
+      "source": "tests/test_video_scientific_core.py",
+      "target": "tests/test_video_scientific_core.py"
+    },
+    {
+      "source": "tests/test_video_session_actions.py",
+      "target": "tests/test_video_session_actions.py"
+    },
+    {
+      "source": "tests/test_video_session_sources.py",
+      "target": "tests/test_video_session_sources.py"
+    },
+    {
+      "source": "tests/test_video_setup_collection.py",
+      "target": "tests/test_video_setup_collection.py"
+    },
+    {
+      "source": "tests/test_video_source_hash_loading.py",
+      "target": "tests/test_video_source_hash_loading.py"
+    },
+    {
+      "source": "tests/test_video_source_preparation.py",
+      "target": "tests/test_video_source_preparation.py"
+    },
+    {
+      "source": "tests/test_video_source_preprocessing_foundations.py",
+      "target": "tests/test_video_source_preprocessing_foundations.py"
+    },
+    {
+      "source": "tests/test_video_source_sessions.py",
+      "target": "tests/test_video_source_sessions.py"
+    },
+    {
+      "source": "tests/test_video_spatial_temporal_selection.py",
+      "target": "tests/test_video_spatial_temporal_selection.py"
+    },
+    {
+      "source": "tests/test_video_spatialtracker_active_queries.py",
+      "target": "tests/test_video_spatialtracker_active_queries.py"
+    },
+    {
+      "source": "tests/test_video_spatialtracker_attention.py",
+      "target": "tests/test_video_spatialtracker_attention.py"
+    },
+    {
+      "source": "tests/test_video_spatialtracker_chain_readback.py",
+      "target": "tests/test_video_spatialtracker_chain_readback.py"
+    },
+    {
+      "source": "tests/test_video_spatialtracker_download.py",
+      "target": "tests/test_video_spatialtracker_download.py"
+    },
+    {
+      "source": "tests/test_video_spatialtracker_endpoint_probe.py",
+      "target": "tests/test_video_spatialtracker_endpoint_probe.py"
+    },
+    {
+      "source": "tests/test_video_spatialtracker_feasibility.py",
+      "target": "tests/test_video_spatialtracker_feasibility.py"
+    },
+    {
+      "source": "tests/test_video_spatialtracker_identity.py",
+      "target": "tests/test_video_spatialtracker_identity.py"
+    },
+    {
+      "source": "tests/test_video_spatialtracker_window_runner.py",
+      "target": "tests/test_video_spatialtracker_window_runner.py"
+    },
+    {
+      "source": "tests/test_video_spatialtracker_windows.py",
+      "target": "tests/test_video_spatialtracker_windows.py"
+    },
+    {
+      "source": "tests/test_video_synchronization_validation.py",
+      "target": "tests/test_video_synchronization_validation.py"
+    },
+    {
+      "source": "tests/test_video_synthetic_matrix.py",
+      "target": "tests/test_video_synthetic_matrix.py"
+    },
+    {
+      "source": "tests/test_video_synthetic_validation.py",
+      "target": "tests/test_video_synthetic_validation.py"
+    },
+    {
+      "source": "tests/test_video_tapir_variants.py",
+      "target": "tests/test_video_tapir_variants.py"
+    },
+    {
+      "source": "tests/test_video_tapnext_cache.py",
+      "target": "tests/test_video_tapnext_cache.py"
+    },
+    {
+      "source": "tests/test_video_tapnext_corrections.py",
+      "target": "tests/test_video_tapnext_corrections.py"
+    },
+    {
+      "source": "tests/test_video_tapnext_diagnostic.py",
+      "target": "tests/test_video_tapnext_diagnostic.py"
+    },
+    {
+      "source": "tests/test_video_tapnext_forward.py",
+      "target": "tests/test_video_tapnext_forward.py"
+    },
+    {
+      "source": "tests/test_video_tapnext_forward_ui.py",
+      "target": "tests/test_video_tapnext_forward_ui.py"
+    },
+    {
+      "source": "tests/test_video_tapnext_original_backends.py",
+      "target": "tests/test_video_tapnext_original_backends.py"
+    },
+    {
+      "source": "tests/test_video_tapnext_variant_ui.py",
+      "target": "tests/test_video_tapnext_variant_ui.py"
+    },
+    {
+      "source": "tests/test_video_tapnext_workflow.py",
+      "target": "tests/test_video_tapnext_workflow.py"
+    },
+    {
+      "source": "tests/test_video_tracker_resolution_ui.py",
+      "target": "tests/test_video_tracker_resolution_ui.py"
+    },
+    {
+      "source": "tests/test_video_tracking_histories.py",
+      "target": "tests/test_video_tracking_histories.py"
+    },
+    {
+      "source": "tests/test_video_tracking_input_ui.py",
+      "target": "tests/test_video_tracking_input_ui.py"
+    },
+    {
+      "source": "tests/test_video_tracking_library.py",
+      "target": "tests/test_video_tracking_library.py"
+    },
+    {
+      "source": "tests/test_video_tracking_progress.py",
+      "target": "tests/test_video_tracking_progress.py"
+    },
+    {
+      "source": "tests/test_video_tracking_scope.py",
+      "target": "tests/test_video_tracking_scope.py"
+    },
+    {
+      "source": "tests/test_video_trial_initialization.py",
+      "target": "tests/test_video_trial_initialization.py"
+    },
+    {
+      "source": "tests/test_video_validation_batch.py",
+      "target": "tests/test_video_validation_batch.py"
+    },
+    {
+      "source": "tests/test_video_validation_evidence.py",
+      "target": "tests/test_video_validation_evidence.py"
+    },
+    {
+      "source": "tests/test_video_validation_protocol_campaign.py",
+      "target": "tests/test_video_validation_protocol_campaign.py"
+    },
+    {
+      "source": "tests/test_video_workbench.py",
+      "target": "tests/test_video_workbench.py"
+    },
+    {
+      "source": "tests/test_vtk_sdk_review.py",
+      "target": "tests/test_vtk_sdk_review.py"
+    },
+    {
+      "source": "tests/test_vtk_source_review.py",
+      "target": "tests/test_vtk_source_review.py"
+    },
+    {
+      "source": "tests/test_windows_qualification_runner.py",
+      "target": "tests/test_windows_qualification_runner.py"
+    },
+    {
+      "source": "tests/test_workspace_chrome.py",
+      "target": "tests/test_workspace_chrome.py"
+    },
+    {
+      "source": "tests/test_workspace_transaction.py",
+      "target": "tests/test_workspace_transaction.py"
+    },
+    {
+      "source": "tests/tracking_revision_fixtures.py",
+      "target": "tests/tracking_revision_fixtures.py"
+    },
+    {
+      "source": "tools/download_spatialtracker_checkpoints.py",
+      "target": "tools/download_spatialtracker_checkpoints.py"
+    },
+    {
+      "source": "tools/prepare_tracker_variant_assets.py",
+      "target": "tools/prepare_tracker_variant_assets.py"
+    },
+    {
+      "source": "tools/probe_spatialtracker_endpoints.py",
+      "target": "tools/probe_spatialtracker_endpoints.py"
+    },
+    {
+      "source": "tools/probe_spatialtracker_windows.py",
+      "target": "tools/probe_spatialtracker_windows.py"
+    },
+    {
+      "source": "tools/probe_spatialtrackerv2.py",
+      "target": "tools/probe_spatialtrackerv2.py"
+    },
+    {
+      "source": "tools/register_neural_runtimes.ps1",
+      "target": "tools/register_neural_runtimes.ps1"
+    },
+    {
+      "source": "tools/render_spatialtracker_window_chain.py",
+      "target": "tools/render_spatialtracker_window_chain.py"
+    },
+    {
+      "source": "tools/validate_neural_backends_e1.py",
+      "target": "tools/validate_neural_backends_e1.py"
+    },
+    {
+      "source": "tools/validate_spatialtracker_window_chain.py",
+      "target": "tools/validate_spatialtracker_window_chain.py"
+    },
+    {
+      "source": "tools/validate_tapnext_corrections.py",
+      "target": "tools/validate_tapnext_corrections.py"
+    },
+    {
+      "source": "tools/validate_tracker_variant_ipc.py",
+      "target": "tools/validate_tracker_variant_ipc.py"
+    },
+    {
+      "source": "tools/validate_tracker_variant_runtime.py",
+      "target": "tools/validate_tracker_variant_runtime.py"
+    },
+    {
+      "source": "tools/video_manifest.py",
+      "target": "tools/video_manifest.py"
+    },
+    {
+      "source": "release/FULL_PACKAGE_ASSEMBLY.md",
+      "target": "release/FULL_PACKAGE_ASSEMBLY.md"
+    },
+    {
+      "source": "release/FULL_PACKAGING_SPECIFICATION.md",
+      "target": "release/FULL_PACKAGING_SPECIFICATION.md"
+    },
+    {
+      "source": "release/ISOLATED_BUILD_ENVIRONMENTS.md",
+      "target": "release/ISOLATED_BUILD_ENVIRONMENTS.md"
+    },
+    {
+      "source": "release/article-artwork-1.0.0.json",
+      "target": "release/article-artwork-1.0.0.json"
+    },
+    {
+      "source": "scripts/FullPackageLauncher.cs",
+      "target": "scripts/FullPackageLauncher.cs"
+    },
+    {
+      "source": "scripts/check_full_package_runtimes.py",
+      "target": "scripts/check_full_package_runtimes.py"
+    },
+    {
+      "source": "scripts/check_isolated_build.py",
+      "target": "scripts/check_isolated_build.py"
+    },
+    {
+      "source": "scripts/prepare_full_package.py",
+      "target": "scripts/prepare_full_package.py"
+    },
+    {
+      "source": "scripts/prepare_isolated_build.py",
+      "target": "scripts/prepare_isolated_build.py"
+    },
+    {
+      "source": "scripts/prepare_release_manifest.py",
+      "target": "scripts/prepare_release_manifest.py"
+    },
+    {
+      "source": "scripts/refresh_build_licences.py",
+      "target": "scripts/refresh_build_licences.py"
+    },
+    {
+      "source": "scripts/verify_full_package.py",
+      "target": "scripts/verify_full_package.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/resources/article/workflow.drawio.svg",
+      "target": "src/cervical_imu_lab/resources/article/workflow.drawio.svg"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/__init__.py",
+      "target": "src/cervical_imu_lab/services/manuscript/__init__.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/colours.py",
+      "target": "src/cervical_imu_lab/services/manuscript/colours.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/components.py",
+      "target": "src/cervical_imu_lab/services/manuscript/components.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/data.py",
+      "target": "src/cervical_imu_lab/services/manuscript/data.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/endpoints.py",
+      "target": "src/cervical_imu_lab/services/manuscript/endpoints.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/export.py",
+      "target": "src/cervical_imu_lab/services/manuscript/export.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/layout.py",
+      "target": "src/cervical_imu_lab/services/manuscript/layout.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/omission.py",
+      "target": "src/cervical_imu_lab/services/manuscript/omission.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/omission_raster.py",
+      "target": "src/cervical_imu_lab/services/manuscript/omission_raster.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/pages.py",
+      "target": "src/cervical_imu_lab/services/manuscript/pages.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/parameter_results.py",
+      "target": "src/cervical_imu_lab/services/manuscript/parameter_results.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/parameters.py",
+      "target": "src/cervical_imu_lab/services/manuscript/parameters.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/profiles.py",
+      "target": "src/cervical_imu_lab/services/manuscript/profiles.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/style.py",
+      "target": "src/cervical_imu_lab/services/manuscript/style.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/timing.py",
+      "target": "src/cervical_imu_lab/services/manuscript/timing.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/services/manuscript/workflow.py",
+      "target": "src/cervical_imu_lab/services/manuscript/workflow.py"
+    },
+    {
+      "source": "src/cervical_imu_lab/ui/manuscript_view.py",
+      "target": "src/cervical_imu_lab/ui/manuscript_view.py"
+    },
+    {
+      "source": "tests/test_full_package_assembly.py",
+      "target": "tests/test_full_package_assembly.py"
+    },
+    {
+      "source": "tests/test_manuscript_equalized.py",
+      "target": "tests/test_manuscript_equalized.py"
+    },
+    {
+      "source": "scripts/release_license_catalog.py",
+      "target": "scripts/release_license_catalog.py"
+    },
+    {
+      "source": "release/PORTABLE_README.md",
+      "target": "release/PORTABLE_README.md"
+    },
+    {
+      "source": "docs/GPU_LIBRARY_REPLACEMENT.md",
+      "target": "docs/GPU_LIBRARY_REPLACEMENT.md"
+    },
+    {
+      "source": "docs/GPU_RECIPIENT_TERMS.md",
+      "target": "docs/GPU_RECIPIENT_TERMS.md"
+    },
+    {
+      "source": "docs/GPU_RUNTIME_TERMS.md",
+      "target": "docs/GPU_RUNTIME_TERMS.md"
+    }
+  ]
+}

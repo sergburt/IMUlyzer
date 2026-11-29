@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: >-
+  Please cite IMUlyzer 1.0.0 using the software DOI. For study results,
+  also record the exact source commit or manifest hash and the study RUN.
+type: software
+title: "IMUlyzer: Software for External Segment-Based Cervical Motion Analysis"
+version: "1.0.0"
+doi: 10.5281/zenodo.24657631
+repository-code: https://github.com/sergburt/IMUlyzer
+authors:
+  - family-names: Burtovojs
+    given-names: Sergejs
+    orcid: https://orcid.org/0009-0009-4112-6922
+  - family-names: Burtovaja
+    given-names: Nicole
+    orcid: https://orcid.org/0009-0003-6009-7369
+abstract: >-
+  Windows research workbench for IMU processing, video holder tracking,
+  external sensor-chain reconstruction, holder-model diagnostics,
+  parameter and timing sensitivity analysis, and reproducible figure export.
+keywords:
+  - inertial measurement units
+  - video tracking
+  - sensor-chain reconstruction
+  - sensitivity analysis
+  - research software
+license: Apache-2.0
+# Project-owned software only; third-party components retain their own terms.
